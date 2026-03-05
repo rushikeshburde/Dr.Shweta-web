@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dr.Shweta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#fcf3f1', // Ultra Light Peach
+                            100: '#fae7e3',
+                            200: '#f5cdc6',
+                            300: '#f0b1a5',
+                            400: '#eda294',
+                            500: '#f2b7ac', // Base requested color
+                            600: '#d99e93', // Darker variations for hover
+                            700: '#b88176', // Muted dark peach
+                            800: '#8c5d53',
+                            900: '#694139',
+                        },
+                        secondary: {
+                            50: '#F5F3FF',
+                            100: '#EDE9FE',
+                            500: '#8B5CF6',
+                            600: '#7C3AED',
+                        },
+                        text: {
+                            primary: '#2B2B2B', // Charcoal Text
+                        },
+                    },
+                    fontFamily: {
+                        headline: ['Playfair Display', 'serif'], // Headline Font
+                        body: ['Inter', 'sans-serif'], // Body Font
+                    },
+                },
+            },
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            /* IE and Edge */
+            scrollbar-width: none;
+            /* Firefox */
+        }
+    </style>
+    <script type="importmap">
+{
+ "imports": {
+ "react": "https://esm.sh/react@18.2.0",
+ "react/": "https://esm.sh/react@18.2.0/",
+ "react-dom": "https://esm.sh/react-dom@18.2.0",
+ "react-dom/": "https://esm.sh/react-dom@18.2.0/",
+ "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+ "react-router-dom": "https://esm.sh/react-router-dom@6.22.0?deps=react@18.2.0,react-dom@18.2.0",
+ "lucide-react": "https://esm.sh/lucide-react@0.344.0?deps=react@18.2.0,react-dom@18.2.0",
+ "framer-motion": "https://esm.sh/framer-motion@11.0.8?deps=react@18.2.0,react-dom@18.2.0",
+ "swiper": "https://esm.sh/swiper@11.0.7",
+ "swiper/react": "https://esm.sh/swiper@11.0.7/react?deps=react@18.2.0",
+ "swiper/modules": "https://esm.sh/swiper@11.0.7/modules",
+ "swiper/": "https://esm.sh/swiper@^12.1.0/"
+ }
+}
+</script>
+    <link rel="stylesheet" href="/index.css">
+</head>
+
+<body class="bg-primary-50 text-text-primary transition-colors duration-300">
+    <div id="root"></div>
+    <section id="hero" class="px-6 py-12 bg-primary-500 text-slate-900">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl font-headline font-bold mb-4">Strengthening the Mind. Rebuilding the Body. Elevating the
+                Individual.</h1>
+            <p class="text-lg font-body mb-6">An integrative healing model combining medical precision, brain
+                conditioning, and root-cause transformation.</p>
+            <a href="/appointment"
+                class="px-6 py-3 bg-primary-600 text-white font-bold rounded-md hover:bg-primary-700">Book a
+                Consultation</a>
+        </div>
+    </section>
+    <section id="philosophy" class="px-6 py-12 bg-primary-50 ">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-headline font-bold mb-4">Our Philosophy</h2>
+            <p class="text-lg font-body">Mind influences biology. Healing can be structured. Empowerment is essential.
+            </p>
+        </div>
+    </section>
+    <section id="method" class="px-6 py-12 bg-primary-100 ">
+        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div>
+                <h3 class="text-xl font-headline font-bold mb-2">Root Cause Analysis</h3>
+                <p class="text-sm font-body">Identifying the underlying factors driving health issues.</p>
+            </div>
+            <div>
+                <h3 class="text-xl font-headline font-bold mb-2">Precision-Based Medicine</h3>
+                <p class="text-sm font-body">Tailored treatment plans for individual needs.</p>
+            </div>
+            <div>
+                <h3 class="text-xl font-headline font-bold mb-2">Brain Reconditioning</h3>
+                <p class="text-sm font-body">Rewiring mental patterns for resilience and growth.</p>
+            </div>
+            <div>
+                <h3 class="text-xl font-headline font-bold mb-2">Long-Term Empowerment</h3>
+                <p class="text-sm font-body">Building sustainable habits for lasting transformation.</p>
+            </div>
+        </div>
+    </section>
+    <section id="who-this-is-for" class="px-6 py-12 bg-primary-50 ">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-headline font-bold mb-4">Who This Is For</h2>
+            <ul class="list-disc list-inside text-lg font-body">
+                <li>Chronic conditions</li>
+                <li>Stress-related disorders</li>
+                <li>High-functioning professionals</li>
+                <li>Individuals seeking lasting transformation</li>
+            </ul>
+        </div>
+    </section>
+    <section id="authority-statement" class="px-6 py-12 bg-primary-500 text-slate-900">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-lg font-body italic">“I understand your pain deeply — and I apply a structured,
+                science-informed system to help you rise stronger than it.”</p>
+        </div>
+    </section>
+    <script type="module" src="./index.tsx"></script>
+    <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
