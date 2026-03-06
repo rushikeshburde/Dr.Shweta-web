@@ -178,15 +178,18 @@ const StyledWrapper = styled.div`
 
   /* Icon styling */
   .icon-wrapper {
-    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
     transition: 0.5s;
     color: #ffffff;
-    transform: translateY(15px) scale(1.3);
+    transform: translateY(15px) scale(1);
     filter: drop-shadow(0 0 8px rgba(255,255,255,0.6)); /* blur effect */
   }
   
   .glass-container .glass:hover .icon-wrapper {
-    transform: translateY(-15px) scale(1.5);
+    transform: translateY(-15px) scale(1.1);
     color: #000000;
     filter: none;
   }

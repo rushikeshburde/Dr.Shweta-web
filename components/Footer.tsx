@@ -11,7 +11,7 @@ const Footer = () => {
           <div>
             <div className="flex items-center gap-2 mb-6 text-white">
               <div className="w-8 h-8 bg-primary-500 rounded-lg flex items-center justify-center font-bold text-slate-900">L</div>
-              <span className="text-2xl font-bold">Lumina</span>
+              <span className="text-2xl font-bold">DR.Shweta Dubey</span>
             </div>
             <p className="mb-6 text-slate-400">
               Providing world-class healthcare with a focus on patient comfort and advanced medical treatments.

@@ -153,22 +153,22 @@ export const WHY_CHOOSE_US: WhyChooseItem[] = [
   {
     title: 'Advanced Technology',
     description: 'We utilize the latest medical equipment to ensure accurate diagnoses.',
-    icon: <Zap className="w-6 h-6" />,
+    icon: <Zap className="w-12 h-12" />,
   },
   {
     title: 'Certified Experts',
     description: 'Our team consists of board-certified specialists with years of experience.',
-    icon: <BadgeCheck className="w-6 h-6" />,
+    icon: <BadgeCheck className="w-12 h-12" />,
   },
   {
     title: 'Patient-Centric Approach',
     description: 'Your comfort and health are our top priorities in every treatment plan.',
-    icon: <Users className="w-6 h-6" />,
+    icon: <Users className="w-12 h-12" />,
   },
   {
     title: 'Affordable Packages',
     description: 'Premium healthcare services at competitive and transparent prices.',
-    icon: <Smile className="w-6 h-6" />,
+    icon: <Smile className="w-12 h-12" />,
   },
 ];
 
