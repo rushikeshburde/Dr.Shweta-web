@@ -208,20 +208,20 @@ export const DOCTORS: Doctor[] = [];
 
 export const FAQS: FaqItem[] = [
   {
-    question: 'How do I book an appointment?',
-    answer: 'You can book an appointment directly through our website using the form below, or by calling our reception desk.',
+    question: 'What is Mind-Body Healing?',
+    answer: 'Mind-Body healing recognizes the deep connection between emotional well-being and physical health. Stress, emotional imbalance, and unresolved experiences can influence the body. Through a personalized and holistic approach, we help harmonize the mind and body to perform deep and lasting healing.',
   },
   {
-    question: 'Do you accept insurance?',
-    answer: 'Yes, we accept most major insurance plans. Please contact our billing department for specific verification.',
+    question: 'How long does the treatment process take?',
+    answer: 'Healings is a personalized journey. The duration of treatment depends on the nature of the condition, its duration, and the overall health of the patient. Acute conditions often respond quickly, while chronic concerns may require a longer, deeper healing process.',
   },
   {
-    question: 'What are your operating hours?',
-    answer: 'We are open Monday to Saturday from 8:00 AM to 8:00 PM. Emergency services are available 24/7.',
+    question: 'Are there any side effects from homeopathic medicines?',
+    answer: 'Homeopathic remedies are prepared in highly refined dilutions and are generally free from harmful side effects when taken under professional supervision.',
   },
   {
-    question: 'Is there parking available?',
-    answer: 'Yes, we have a dedicated free parking lot for all our patients visiting the clinic.',
+    question: 'Do you offer online consultation?',
+    answer: 'Yes, we offer private online consultations for patients who prefer the comfort and convenience of receiving care from home. Medicines and guidance can be arranged accordingly.',
   },
 ];
 
