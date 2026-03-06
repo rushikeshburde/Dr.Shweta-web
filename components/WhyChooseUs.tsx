@@ -10,7 +10,7 @@ const WhyChooseUs = () => {
       <div
         className="absolute inset-0 z-0 opacity-70"
         style={{
-          backgroundImage: "url('/why-choose-us-bg.jpg')",
+          backgroundImage: "url('/bg3.png')",
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}

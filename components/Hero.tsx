@@ -20,7 +20,7 @@ const Hero = () => {
             >
                 <div className="absolute inset-0 bg-gradient-to-r from-slate-50/90 to-slate-50/50 z-10" />
                 <img
-                    src="/hero-bg.jpg"
+                    src="/hero-bg.png"
                     alt="Medical Clinic Background"
                     className="w-full h-full object-cover"
                 />
