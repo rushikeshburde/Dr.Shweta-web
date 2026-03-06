@@ -4,7 +4,7 @@ import About from './About';
 import Services from './Services';
 import Process from './Process';
 import Testimonials from './Testimonials';
-import VideoTestimonials from './VideoTestimonials';
+
 import Appointment from './Appointment';
 import FAQ from './FAQ';
 import WhyChooseUs from './WhyChooseUs';
@@ -28,7 +28,7 @@ export const HomePage = () => {
             <WhyChooseUs />
             <Process />
             <Testimonials />
-            <VideoTestimonials />
+
             <Appointment />
             <FAQ />
         </>
@@ -71,7 +71,7 @@ export const TestimonialsPage = () => {
     return (
         <div className="pt-20">
             <Testimonials />
-            <VideoTestimonials />
+
         </div>
     );
 };

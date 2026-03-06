@@ -3,10 +3,11 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay, Pagination } from 'swiper/modules';
 import { Star, Quote } from 'lucide-react';
 import { TESTIMONIALS } from '../constants';
+import VideoTestimonials from './VideoTestimonials';
 
 const Testimonials = () => {
     return (
-        <section id="testimonials" className="py-20 bg-cover bg-center bg-no-repeat relative overflow-hidden" style={{ backgroundImage: 'url("/testimonial.png")' }}>
+        <section id="testimonials" className="pt-20 bg-cover bg-center bg-no-repeat relative overflow-hidden" style={{ backgroundImage: 'url("/testimonial.png")' }}>
             <div className="absolute inset-0 bg-primary-900/40" />
             <div className="container mx-auto px-4 relative z-10">
                 <div className="text-center mb-16">
@@ -52,6 +53,8 @@ const Testimonials = () => {
                     ))}
                 </Swiper>
             </div>
+
+            <VideoTestimonials />
         </section>
     );
 };
