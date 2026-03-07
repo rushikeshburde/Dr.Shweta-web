@@ -31,14 +31,12 @@ const Navbar: React.FC<NavbarProps> = () => {
             <div className="container mx-auto px-4 flex items-center justify-between">
                 {/* Logo */}
                 <Link to="/" className="flex items-center gap-3 group">
-                    <img 
-                        src="/logo dr.png" 
-                        alt="Dr. Shweta Logo" 
-                        className="h-16 md:h-20 w-auto object-contain flex-shrink-0 transition-transform group-hover:scale-105" 
+                    <img
+                        src="/logo dr.png"
+                        alt="Dr. Shweta Logo"
+                        className="h-16 md:h-20 w-auto object-contain flex-shrink-0 transition-transform group-hover:scale-105"
                     />
-                    <span className={`font-bold text-xl md:text-2xl tracking-tight hidden sm:inline ${isScrolled ? 'text-slate-900' : 'text-slate-900'}`}>
-                        DR.Shweta
-                    </span>
+
                 </Link>
 
                 {/* Desktop Nav */}
