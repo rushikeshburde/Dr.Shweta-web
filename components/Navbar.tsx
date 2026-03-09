@@ -34,9 +34,9 @@ const Navbar: React.FC<NavbarProps> = () => {
                     <img 
                         src="/logo dr.png" 
                         alt="Dr. Shweta Logo" 
-                        className="h-16 md:h-20 w-auto object-contain flex-shrink-0 transition-transform group-hover:scale-105" 
+                        className="h-12 w-auto object-contain flex-shrink-0 transition-transform group-hover:scale-105" 
                     />
-                    <span className={`font-bold text-xl md:text-2xl tracking-tight hidden sm:inline ${isScrolled ? 'text-slate-900' : 'text-slate-900'}`}>
+                    <span className={`font-bold text-lg md:text-xl tracking-tight hidden sm:inline ${isScrolled ? 'text-slate-900' : 'text-slate-900'}`}>
                         DR.Shweta
                     </span>
                 </Link>

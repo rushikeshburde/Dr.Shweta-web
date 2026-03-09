@@ -84,7 +84,7 @@ const Appointment = () => {
                                     name="message"
                                     value={formState.message}
                                     onChange={handleChange}
-                                    placeholder="Describe your problem (Optional)"
+                                    placeholder="Complaints"
                                     rows={3}
                                     className="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-primary-500 outline-none transition-all resize-none"
                                 />

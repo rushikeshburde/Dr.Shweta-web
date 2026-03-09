@@ -117,9 +117,9 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     id: 3,
-    name: 'Emily Davis',
+    name: 'Joyce',
     role: 'Patient',
-    content: 'Booking an appointment was easy, and the wait time was minimal. Highly recommend this clinic for families.',
+    content: 'After completing the 21-day and 90-day programmes with Dr.Shweta, I experienced a positive transformation in my overall health and well-being.I am truly greatful for Dr.Shweta gidance and support throughout this journey.',
     rating: 4,
     image: 'https://picsum.photos/seed/emily/100/100',
   },

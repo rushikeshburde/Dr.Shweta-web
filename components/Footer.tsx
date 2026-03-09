@@ -9,13 +9,13 @@ const Footer = () => {
 
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-4 mb-6">
+            <div className="flex flex-col items-start gap-3 mb-6">
               <img 
                 src="logo dr.png" 
                 alt="Dr. Shweta Logo" 
-                className="h-20 w-auto object-contain flex-shrink-0" 
+                className="h-16 w-auto object-contain" 
               />
-              <span className="text-lg md:text-xl font-bold text-white">DR.Shweta<br />Dubey</span>
+              <span className="text-lg md:text-xl font-bold text-white">DR.Shweta Dubey</span>
             </div>
             <p className="mb-6 text-slate-400">
               Providing world-class healthcare with a focus on patient comfort and advanced medical treatments.
@@ -54,7 +54,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="text-primary-500 flex-shrink-0" size={20} />
-                <span>info@luminaclinic.com</span>
+                <span>DR.Shweta Dubey.com</span>
               </li>
             </ul>
           </div>
@@ -80,7 +80,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-500">
-          <p>&copy; {new Date().getFullYear()} Lumina Medical Clinic. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Dr. Shweta Dubey. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-white">Privacy Policy</a>
             <a href="#" className="hover:text-white">Terms of Service</a>
