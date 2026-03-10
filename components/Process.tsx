@@ -13,8 +13,6 @@ const Process = () => {
         </div>
 
         <div className="relative">
-          <div className="hidden lg:block absolute top-[40%] left-0 w-full h-0.5 bg-slate-200 z-0 origin-left" />
-
           <div className="flex flex-wrap justify-center gap-8 relative z-10 w-full">
             {PROCESS_STEPS.map((step, index) => (
               <StyledWrapper key={index}>
