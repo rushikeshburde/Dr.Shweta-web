@@ -9,23 +9,13 @@ const Footer = () => {
 
           {/* Brand */}
           <div>
-<<<<<<< HEAD
-            <div className="flex items-center gap-4 mb-6">
+            <div className="flex flex-col items-start gap-3 mb-6">
               <img
                 src="logo dr.png"
                 alt="Dr. Shweta Logo"
-                className="h-20 w-auto object-contain flex-shrink-0"
-              />
-
-=======
-            <div className="flex flex-col items-start gap-3 mb-6">
-              <img 
-                src="logo dr.png" 
-                alt="Dr. Shweta Logo" 
-                className="h-16 w-auto object-contain" 
+                className="h-16 w-auto object-contain"
               />
               <span className="text-lg md:text-xl font-bold text-white">DR.Shweta Dubey</span>
->>>>>>> 1058cc407fdaf62afafdc9b90d42e5892e307f43
             </div>
             <p className="mb-6 text-slate-400">
               Providing world-class healthcare with a focus on patient comfort and advanced medical treatments.
