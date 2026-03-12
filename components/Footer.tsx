@@ -54,7 +54,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="text-primary-500 flex-shrink-0" size={20} />
-                <span>DR.Shweta Dubey.com</span>
+                <span>connect@drshwetaempowers.com</span>
               </li>
             </ul>
           </div>
