@@ -32,9 +32,9 @@ const Navbar: React.FC = () => {
                 items={navItems}
                 activeHref={location.pathname}
                 ease="power2.easeOut"
-                baseColor="#1e293b"
+                baseColor="#fb7185"
                 pillColor="#ffffff"
-                hoveredPillTextColor="#ffffff"
+                hoveredPillTextColor="#1e293b"
                 pillTextColor="#1e293b"
                 initialLoadAnimation={true}
             />

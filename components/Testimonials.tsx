@@ -62,7 +62,7 @@ const Testimonials = ({ showMoreStories = true }: { showMoreStories?: boolean })
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <motion.p
                         initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
-                        className="text-primary-500 font-semibold tracking-widest uppercase mb-3"
+                        className="text-slate-900 font-semibold tracking-widest uppercase mb-3"
                     >
                         Patient Reviews
                     </motion.p>
@@ -109,7 +109,7 @@ const Testimonials = ({ showMoreStories = true }: { showMoreStories?: boolean })
                 <div className="absolute inset-0 bg-primary-900/40" />
                 <div className="container mx-auto px-4 relative z-10">
                     <div className="text-center mb-16">
-                        <h2 className="text-primary-200 font-semibold tracking-wide uppercase mb-3">Testimonials</h2>
+                        <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">Testimonials</h2>
                         <h3 className="text-4xl font-bold text-white">What Our Patients Say</h3>
                     </div>
                     <Swiper
@@ -162,7 +162,7 @@ const Testimonials = ({ showMoreStories = true }: { showMoreStories?: boolean })
                     <div className="absolute inset-0 bg-white/90" />
                     <div className="container mx-auto px-4 relative z-10">
                         <div className="text-center mb-16">
-                            <h2 className="text-primary-500 font-semibold tracking-wide uppercase mb-3">More Stories</h2>
+                            <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">More Stories</h2>
                             <h3 className="text-4xl font-bold text-slate-900">More Lives Changed</h3>
                         </div>
                         <motion.div

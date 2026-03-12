@@ -14,7 +14,7 @@ const stagger = {
     show: { transition: { staggerChildren: 0.12 } },
 };
 
-const Appointment = () => {
+const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showHeroBanner?: boolean; showContactCards?: boolean }) => {
     const [formState, setFormState] = useState({
         name: '', phone: '', email: '', date: '', message: '',
     });
@@ -34,6 +34,7 @@ const Appointment = () => {
         <section id="appointment" className="relative overflow-hidden bg-white">
 
             {/* ── HERO ─────────────────────────────────────────────── */}
+            {showHeroBanner && (
             <div
                 className="relative py-28 bg-cover bg-center"
                 style={{
@@ -56,7 +57,7 @@ const Appointment = () => {
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <motion.p
                         initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
-                        className="text-primary-500 font-semibold tracking-widest uppercase mb-3"
+                        className="text-slate-900 font-semibold tracking-widest uppercase mb-3"
                     >
                         Get In Touch
                     </motion.p>
@@ -74,8 +75,10 @@ const Appointment = () => {
                     </motion.p>
                 </div>
             </div>
+            )}
 
             {/* ── CONTACT CARDS ────────────────────────────────────── */}
+            {showContactCards && (
             <div
                 className="py-16 bg-cover bg-center relative"
                 style={{
@@ -123,6 +126,7 @@ const Appointment = () => {
                     </motion.div>
                 </div>
             </div>
+            )}
 
             {/* ── APPOINTMENT FORM ─────────────────────────────────── */}
             <div

@@ -41,7 +41,7 @@ const About = ({ showHeroBanner = true }: { showHeroBanner?: boolean }) => {
                     <div className="container mx-auto px-4 relative z-10 text-center">
                         <motion.p
                             initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
-                            className="text-primary-500 font-semibold tracking-widest uppercase mb-3"
+                            className="text-slate-900 font-semibold tracking-widest uppercase mb-3"
                         >
                             About The Doctor
                         </motion.p>
@@ -89,7 +89,7 @@ const About = ({ showHeroBanner = true }: { showHeroBanner?: boolean }) => {
                         {/* Content */}
                         <motion.div variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}>
                             {showHeroBanner && (
-                                <motion.h2 variants={fadeUp} className="text-primary-500 font-semibold tracking-wide uppercase mb-3">
+                                <motion.h2 variants={fadeUp} className="text-slate-900 font-semibold tracking-wide uppercase mb-3">
                                     Our Story
                                 </motion.h2>
                             )}
@@ -124,7 +124,7 @@ const About = ({ showHeroBanner = true }: { showHeroBanner?: boolean }) => {
                 <div className="absolute inset-0 bg-slate-50/90" />
                 <div className="container mx-auto px-4 relative z-10">
                     <div className="text-center mb-16">
-                        <h2 className="text-primary-500 font-semibold tracking-wide uppercase mb-3">Our Philosophy</h2>
+                        <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">Our Philosophy</h2>
                         <h3 className="text-4xl font-bold text-slate-900">The Pillars of Healing</h3>
                     </div>
                     <motion.div

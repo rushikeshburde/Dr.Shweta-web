@@ -27,9 +27,9 @@ export const HomePage = () => {
             <Team />
             <WhyChooseUs />
             <Process />
-            <Testimonials />
+            <Testimonials showMoreStories={false} />
 
-            <Appointment />
+            <Appointment showHeroBanner={false} showContactCards={false} />
             <FAQ />
         </>
     );

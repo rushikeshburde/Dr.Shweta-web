@@ -86,7 +86,7 @@ const Process = () => {
         <div className="container mx-auto px-4 relative z-10 text-center">
           <motion.p
             initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
-            className="text-primary-500 font-semibold tracking-widest uppercase mb-3"
+            className="text-slate-900 font-semibold tracking-widest uppercase mb-3"
           >
             How It Works
           </motion.p>
@@ -94,7 +94,7 @@ const Process = () => {
             initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
             className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight"
           >
-            Your Journey to <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-rose-400">Complete Recovery</span>
+            Your Journey to Complete Recovery
           </motion.h1>
           <motion.p
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}
@@ -109,7 +109,7 @@ const Process = () => {
       <div className="py-20 bg-white overflow-hidden">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-primary-500 font-semibold tracking-wide uppercase mb-3">The 4 Stages</h2>
+            <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">The 4 Stages</h2>
             <h3 className="text-4xl font-bold text-slate-900">Your Recovery at a Glance</h3>
           </div>
           <div className="relative">
@@ -142,7 +142,7 @@ const Process = () => {
         <div className="absolute inset-0 bg-slate-50/92" />
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
-            <h2 className="text-primary-500 font-semibold tracking-wide uppercase mb-3">Deep Dive</h2>
+            <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">Deep Dive</h2>
             <h3 className="text-4xl font-bold text-slate-900">Our 6-Step Healing Pathway</h3>
           </div>
           <motion.div
@@ -188,7 +188,7 @@ const Process = () => {
             <motion.div
               initial={{ opacity: 0, x: 40 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}
             >
-              <h2 className="text-primary-500 font-semibold tracking-wide uppercase mb-3">What to Expect</h2>
+              <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">What to Expect</h2>
               <h3 className="text-4xl font-bold text-slate-900 mb-6">A Compassionate, Thorough Process</h3>
               <p className="text-slate-600 mb-8 leading-relaxed">
                 Every step of our process is designed with you at the centre. We take the time to truly understand your unique health story before recommending any treatment — because lasting healing begins with deep listening.
