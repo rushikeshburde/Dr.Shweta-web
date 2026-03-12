@@ -1,11 +1,11 @@
 .pill-nav-container {
-  position: absolute;
-  top: 1em;
+  position: relative;
+  top: 0;
   left: 0;
   right: 0;
   z-index: 99;
-  width: 100%;
-  padding: 0 1.5rem;
+  width: auto;
+  padding: 0;
   box-sizing: border-box;
 }
 
@@ -16,14 +16,14 @@
 }
 
 .pill-nav {
-  --nav-h: 42px;
+  --nav-h: 48px;
   --logo: 36px;
-  --pill-pad-x: 18px;
+  --pill-pad-x: 20px;
   --pill-gap: 3px;
-  width: 100%;
+  width: auto;
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 8px;
   box-sizing: border-box;
 }
@@ -73,7 +73,7 @@
   border-radius: 9999px;
   box-sizing: border-box;
   font-weight: 600;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 0;
   text-transform: uppercase;
   letter-spacing: 0.2px;

@@ -106,8 +106,17 @@ const Process = () => {
       </div>
 
       {/* ── ORIGINAL STEP CARDS ──────────────────────────────── */}
-      <div className="py-20 bg-white overflow-hidden">
-        <div className="container mx-auto px-4">
+      <div 
+        className="py-20 overflow-hidden relative bg-cover bg-center"
+        style={{
+          backgroundImage: "url('/background.jpg')",
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundAttachment: 'fixed',
+        }}
+      >
+        <div className="absolute inset-0 bg-white/80" />
+        <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
             <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">The 4 Stages</h2>
             <h3 className="text-4xl font-bold text-slate-900">Your Recovery at a Glance</h3>
@@ -156,10 +165,10 @@ const Process = () => {
                 className="bg-white rounded-3xl p-8 shadow-md border border-slate-100 hover:shadow-xl transition-all duration-300 relative overflow-hidden"
               >
                 <div className={`absolute top-0 right-0 w-28 h-28 rounded-full bg-gradient-to-br ${s.color} opacity-10 -mr-10 -mt-10`} />
-                <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${s.color} flex items-center justify-center text-white mb-5`}>
+                <div className="w-14 h-14 rounded-2xl flex items-center justify-center mb-5" style={{ backgroundColor: '#fb7185', color: '#ffffff' }}>
                   {s.icon}
                 </div>
-                <span className={`text-xs font-black tracking-widest bg-gradient-to-r ${s.color} bg-clip-text text-transparent`}>
+                <span className="text-xs font-black tracking-widest" style={{ color: '#d99e93' }}>
                   STEP {s.step}
                 </span>
                 <h4 className="text-xl font-bold text-slate-900 mt-1 mb-3">{s.title}</h4>
@@ -256,7 +265,7 @@ const StyledWrapper = styled.div`
   .card {
     width: 280px;
     height: 350px;
-    background: #1e293b;
+    background: #fb7185;
     border-radius: 20px;
     display: flex;
     flex-direction: column;
@@ -264,7 +273,7 @@ const StyledWrapper = styled.div`
     justify-content: center;
     color: white;
     transition: 0.2s ease-in-out;
-    border: 2px solid #f2b7ac;
+    border: 2px solid #ffffff;
     position: relative;
     overflow: hidden;
   }
@@ -280,7 +289,7 @@ const StyledWrapper = styled.div`
   .img svg {
     width: 80px;
     height: 80px;
-    color: #f2b7ac;
+    color: #ffffff;
   }
   .textBox {
     opacity: 0;
@@ -295,9 +304,9 @@ const StyledWrapper = styled.div`
     text-align: center;
   }
   .textBox > .text { font-weight: bold; margin: 0; }
-  .textBox > .head { font-size: 22px; color: #f2b7ac; }
-  .textBox > .desc { font-size: 16px; font-weight: normal; color: #e2e8f0; line-height: 1.5; }
-  .textBox > span { font-size: 14px; color: #cbd5e1; text-transform: uppercase; letter-spacing: 1px; font-weight: bold; }
+  .textBox > .head { font-size: 22px; color: #ffffff; }
+  .textBox > .desc { font-size: 16px; font-weight: normal; color: #f5f5f5; line-height: 1.5; }
+  .textBox > span { font-size: 14px; color: #f0f0f0; text-transform: uppercase; letter-spacing: 1px; font-weight: bold; }
   .card:hover > .textBox { opacity: 1; }
   .card:hover > .img { height: 65%; filter: blur(7px); animation: anim 3s infinite; }
   @keyframes anim {
