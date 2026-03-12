@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import Button from './ui/Button';
 import { Calendar, User, Phone, Mail, MessageSquare, MapPin, Clock, CheckCircle, ArrowRight } from 'lucide-react';
-import { FAQS } from '../constants';
+
 
 const fadeUp = {
     hidden: { opacity: 0, y: 40 },
@@ -224,39 +224,7 @@ const Appointment = () => {
                 </div>
             </div>
 
-            {/* ── FAQ ──────────────────────────────────────────────── */}
-            <div
-                className="py-24 relative bg-cover bg-center"
-                style={{
-                    backgroundImage:
-                        "url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80')",
-                }}
-            >
-                <div className="absolute inset-0 bg-white/90" />
-                <div className="container mx-auto px-4 max-w-3xl relative z-10">
-                    <div className="text-center mb-12">
-                        <h2 className="text-primary-500 font-semibold tracking-wide uppercase mb-3">FAQ</h2>
-                        <h3 className="text-4xl font-bold text-slate-900">Frequently Asked Questions</h3>
-                    </div>
-                    <motion.div
-                        variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}
-                        className="space-y-4"
-                    >
-                        {FAQS.map((faq, i) => (
-                            <motion.div
-                                key={i} variants={fadeUp}
-                                className="bg-white rounded-2xl shadow-sm border border-slate-100 p-7"
-                            >
-                                <h4 className="font-bold text-slate-900 mb-2 flex items-start gap-2">
-                                    <span className="text-primary-500 font-black mt-0.5">Q.</span>
-                                    {faq.question}
-                                </h4>
-                                <p className="text-slate-500 leading-relaxed pl-5">{faq.answer}</p>
-                            </motion.div>
-                        ))}
-                    </motion.div>
-                </div>
-            </div>
+
 
             {/* ── FINAL FLOWER BANNER ──────────────────────────────── */}
             <div className="py-16 bg-gradient-to-r from-primary-600 to-rose-500 relative overflow-hidden">

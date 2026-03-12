@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, ChevronDown } from 'lucide-react';
+import React from 'react';
+import { motion } from 'framer-motion';
+import { ArrowRight } from 'lucide-react';
 import { SERVICES } from '../constants';
 
 const fadeUp = {
@@ -20,14 +20,8 @@ const benefits = [
     { title: 'Long-Lasting Results', desc: 'Our approach repairs the foundations of health for sustained wellness, not temporary relief.' },
 ];
 
-const faqs = [
-    { q: 'Is homeopathy safe for children?', a: 'Absolutely. Homeopathic remedies are gentle, non-toxic, and highly effective for children and infants.' },
-    { q: 'How soon will I see results?', a: 'Acute conditions often respond within days. Chronic conditions require a deeper healing process over weeks to months.' },
-    { q: 'Can I take homeopathy alongside conventional medicine?', a: 'Yes. Homeopathy complements conventional treatments and can often reduce dependency on pharmaceutical drugs over time.' },
-];
 
 const Services = () => {
-    const [openFaq, setOpenFaq] = useState<number | null>(null);
 
     return (
         <section id="services" className="relative overflow-hidden bg-white">
@@ -170,52 +164,7 @@ const Services = () => {
                 </div>
             </div>
 
-            {/* ── FAQ ──────────────────────────────────────────────── */}
-            <div
-                className="py-24 relative bg-cover bg-center"
-                style={{
-                    backgroundImage:
-                        "url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80')",
-                }}
-            >
-                <div className="absolute inset-0 bg-white/88" />
-                <div className="container mx-auto px-4 max-w-3xl relative z-10">
-                    <div className="text-center mb-12">
-                        <h2 className="text-primary-500 font-semibold tracking-wide uppercase mb-3">FAQ</h2>
-                        <h3 className="text-4xl font-bold text-slate-900">Common Questions</h3>
-                    </div>
-                    <div className="space-y-4">
-                        {faqs.map((faq, i) => (
-                            <motion.div
-                                key={i}
-                                initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
-                                transition={{ delay: i * 0.1 }}
-                                className="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden"
-                            >
-                                <button
-                                    className="w-full flex justify-between items-center px-7 py-5 text-left font-semibold text-slate-900 hover:bg-slate-50 transition-colors"
-                                    onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                                >
-                                    {faq.q}
-                                    <motion.div animate={{ rotate: openFaq === i ? 180 : 0 }} transition={{ duration: 0.3 }}>
-                                        <ChevronDown size={20} className="text-primary-500" />
-                                    </motion.div>
-                                </button>
-                                <AnimatePresence>
-                                    {openFaq === i && (
-                                        <motion.div
-                                            initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }}
-                                            exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.3 }}
-                                        >
-                                            <p className="px-7 pb-5 text-slate-600 leading-relaxed">{faq.a}</p>
-                                        </motion.div>
-                                    )}
-                                </AnimatePresence>
-                            </motion.div>
-                        ))}
-                    </div>
-                </div>
-            </div>
+
         </section>
     );
 };

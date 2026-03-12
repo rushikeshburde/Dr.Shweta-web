@@ -35,7 +35,7 @@ const extraTestimonials = [
     },
 ];
 
-const Testimonials = () => {
+const Testimonials = ({ showMoreStories = true }: { showMoreStories?: boolean }) => {
     return (
         <section id="testimonials" className="relative overflow-hidden bg-white">
 
@@ -151,50 +151,52 @@ const Testimonials = () => {
             </div>
 
             {/* ── EXTRA TESTIMONIAL GRID ───────────────────────────── */}
-            <div
-                className="py-24 relative bg-cover bg-center"
-                style={{
-                    backgroundImage:
-                        "url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80')",
-                }}
-            >
-                <div className="absolute inset-0 bg-white/90" />
-                <div className="container mx-auto px-4 relative z-10">
-                    <div className="text-center mb-16">
-                        <h2 className="text-primary-500 font-semibold tracking-wide uppercase mb-3">More Stories</h2>
-                        <h3 className="text-4xl font-bold text-slate-900">More Lives Changed</h3>
+            {showMoreStories && (
+                <div
+                    className="py-24 relative bg-cover bg-center"
+                    style={{
+                        backgroundImage:
+                            "url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80')",
+                    }}
+                >
+                    <div className="absolute inset-0 bg-white/90" />
+                    <div className="container mx-auto px-4 relative z-10">
+                        <div className="text-center mb-16">
+                            <h2 className="text-primary-500 font-semibold tracking-wide uppercase mb-3">More Stories</h2>
+                            <h3 className="text-4xl font-bold text-slate-900">More Lives Changed</h3>
+                        </div>
+                        <motion.div
+                            variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}
+                            className="grid md:grid-cols-2 gap-8"
+                        >
+                            {extraTestimonials.map((t, i) => (
+                                <motion.div
+                                    key={i} variants={fadeUp}
+                                    className="bg-white rounded-3xl p-8 shadow-md border border-slate-100 hover:shadow-xl transition-shadow duration-300 relative overflow-hidden"
+                                >
+                                    <div className="absolute top-0 right-0 w-24 h-24 bg-primary-50 rounded-full -mr-8 -mt-8" />
+                                    <Quote className="text-primary-200 w-8 h-8 mb-4 relative z-10" />
+                                    <div className="flex mb-4">
+                                        {[...Array(5)].map((_, j) => (
+                                            <Star key={j} size={16} className={j < t.stars ? 'text-yellow-400 fill-yellow-400' : 'text-slate-200'} />
+                                        ))}
+                                    </div>
+                                    <p className="text-slate-600 italic mb-6 leading-relaxed">"{t.quote}"</p>
+                                    <div className="flex items-center gap-3">
+                                        <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary-400 to-rose-400 flex items-center justify-center text-white font-bold">
+                                            {t.name[0]}
+                                        </div>
+                                        <div>
+                                            <p className="font-bold text-slate-900">{t.name}</p>
+                                            <p className="text-xs text-slate-500 uppercase tracking-wide">{t.role}</p>
+                                        </div>
+                                    </div>
+                                </motion.div>
+                            ))}
+                        </motion.div>
                     </div>
-                    <motion.div
-                        variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}
-                        className="grid md:grid-cols-2 gap-8"
-                    >
-                        {extraTestimonials.map((t, i) => (
-                            <motion.div
-                                key={i} variants={fadeUp}
-                                className="bg-white rounded-3xl p-8 shadow-md border border-slate-100 hover:shadow-xl transition-shadow duration-300 relative overflow-hidden"
-                            >
-                                <div className="absolute top-0 right-0 w-24 h-24 bg-primary-50 rounded-full -mr-8 -mt-8" />
-                                <Quote className="text-primary-200 w-8 h-8 mb-4 relative z-10" />
-                                <div className="flex mb-4">
-                                    {[...Array(5)].map((_, j) => (
-                                        <Star key={j} size={16} className={j < t.stars ? 'text-yellow-400 fill-yellow-400' : 'text-slate-200'} />
-                                    ))}
-                                </div>
-                                <p className="text-slate-600 italic mb-6 leading-relaxed">"{t.quote}"</p>
-                                <div className="flex items-center gap-3">
-                                    <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary-400 to-rose-400 flex items-center justify-center text-white font-bold">
-                                        {t.name[0]}
-                                    </div>
-                                    <div>
-                                        <p className="font-bold text-slate-900">{t.name}</p>
-                                        <p className="text-xs text-slate-500 uppercase tracking-wide">{t.role}</p>
-                                    </div>
-                                </div>
-                            </motion.div>
-                        ))}
-                    </motion.div>
                 </div>
-            </div>
+            )}
 
             {/* ── HEART CTA ────────────────────────────────────────── */}
             <div className="py-20 bg-gradient-to-r from-primary-600 to-rose-500 relative overflow-hidden">

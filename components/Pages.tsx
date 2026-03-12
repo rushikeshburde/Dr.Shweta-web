@@ -22,7 +22,7 @@ export const HomePage = () => {
     return (
         <>
             <Hero />
-            <About />
+            <About showHeroBanner={false} />
             <Services />
             <Team />
             <WhyChooseUs />

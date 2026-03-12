@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Award, GraduationCap, Building, Leaf, Heart, Brain, ShieldCheck, Star } from 'lucide-react';
+import { Award, GraduationCap, Building, Leaf, Heart, Brain, ShieldCheck } from 'lucide-react';
 
 const fadeUp = {
     hidden: { opacity: 0, y: 40 },
@@ -12,46 +12,48 @@ const stagger = {
     show: { transition: { staggerChildren: 0.15 } },
 };
 
-const About = () => {
+const About = ({ showHeroBanner = true }: { showHeroBanner?: boolean }) => {
     return (
         <section id="about" className="relative overflow-hidden bg-white">
 
             {/* ── HERO BANNER ─────────────────────────────────────── */}
-            <div
-                className="relative py-28 bg-cover bg-center"
-                style={{
-                    backgroundImage:
-                        "url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80')",
-                }}
-            >
-                <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-white/60 to-white" />
-                {/* Floating flowers */}
-                {['🌸', '🌺', '🌼', '🌻', '🌹'].map((f, i) => (
-                    <motion.div
-                        key={i}
-                        className="absolute text-4xl select-none pointer-events-none"
-                        style={{ left: `${10 + i * 18}%`, top: `${15 + (i % 2) * 30}%` }}
-                        animate={{ y: [0, -18, 0], rotate: [0, 10, -10, 0] }}
-                        transition={{ duration: 5 + i, repeat: Infinity, ease: 'easeInOut' }}
-                    >
-                        {f}
-                    </motion.div>
-                ))}
-                <div className="container mx-auto px-4 relative z-10 text-center">
-                    <motion.p
-                        initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
-                        className="text-primary-500 font-semibold tracking-widest uppercase mb-3"
-                    >
-                        About The Doctor
-                    </motion.p>
-                    <motion.h1
-                        initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
-                        className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight"
-                    >
-                        Healing <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-rose-400">Mind</span> & Body, Naturally
-                    </motion.h1>
+            {showHeroBanner && (
+                <div
+                    className="relative py-28 bg-cover bg-center"
+                    style={{
+                        backgroundImage:
+                            "url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80')",
+                    }}
+                >
+                    <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-white/60 to-white" />
+                    {/* Floating flowers */}
+                    {['🌸', '🌺', '🌼', '🌻', '🌹'].map((f, i) => (
+                        <motion.div
+                            key={i}
+                            className="absolute text-4xl select-none pointer-events-none"
+                            style={{ left: `${10 + i * 18}%`, top: `${15 + (i % 2) * 30}%` }}
+                            animate={{ y: [0, -18, 0], rotate: [0, 10, -10, 0] }}
+                            transition={{ duration: 5 + i, repeat: Infinity, ease: 'easeInOut' }}
+                        >
+                            {f}
+                        </motion.div>
+                    ))}
+                    <div className="container mx-auto px-4 relative z-10 text-center">
+                        <motion.p
+                            initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
+                            className="text-primary-500 font-semibold tracking-widest uppercase mb-3"
+                        >
+                            About The Doctor
+                        </motion.p>
+                        <motion.h1
+                            initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
+                            className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight"
+                        >
+                            Healing <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-rose-400">Mind</span> & Body, Naturally
+                        </motion.h1>
+                    </div>
                 </div>
-            </div>
+            )}
 
             {/* ── DOCTOR INTRO ────────────────────────────────────── */}
             <div
@@ -86,9 +88,11 @@ const About = () => {
 
                         {/* Content */}
                         <motion.div variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}>
-                            <motion.h2 variants={fadeUp} className="text-primary-500 font-semibold tracking-wide uppercase mb-3">
-                                Our Story
-                            </motion.h2>
+                            {showHeroBanner && (
+                                <motion.h2 variants={fadeUp} className="text-primary-500 font-semibold tracking-wide uppercase mb-3">
+                                    Our Story
+                                </motion.h2>
+                            )}
                             <motion.h3 variants={fadeUp} className="text-4xl font-bold text-slate-900 mb-6">
                                 Dedicated to Your Health & Inner Balance
                             </motion.h3>
@@ -174,47 +178,8 @@ const About = () => {
                 </motion.div>
             </div>
 
-            {/* ── PATIENT TESTIMONIALS SNIPPET ────────────────────── */}
-            <div
-                className="py-24 relative bg-cover bg-center"
-                style={{
-                    backgroundImage:
-                        "url('https://images.unsplash.com/photo-1518895312237-a9e23508077d?auto=format&fit=crop&w=1600&q=80')",
-                }}
-            >
-                <div className="absolute inset-0 bg-white/85" />
-                <div className="container mx-auto px-4 relative z-10">
-                    <div className="text-center mb-12">
-                        <h2 className="text-primary-500 font-semibold tracking-wide uppercase mb-3">Patient Stories</h2>
-                        <h3 className="text-4xl font-bold text-slate-900">Lives Transformed</h3>
-                    </div>
-                    <motion.div
-                        variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}
-                        className="grid md:grid-cols-3 gap-8"
-                    >
-                        {[
-                            {
-                                name: 'Shalini Chandwani', quote: "Dr. Shweta's treatment helped me overcome alopecia with remarkable hair regrowth and restored my confidence.", stars: 5
-                            },
-                            { name: 'Harshil', quote: 'Her medicines and guidance truly worked like magic for me. I felt warmth and holistic healing from my very first call.', stars: 5 },
-                            { name: 'Joyce', quote: 'After the 90-day programme with Dr. Shweta, I experienced a positive transformation in my overall health and well-being.', stars: 4 },
-                        ].map((t, i) => (
-                            <motion.div
-                                key={i} variants={fadeUp}
-                                className="bg-white rounded-3xl p-8 shadow-md border border-slate-100"
-                            >
-                                <div className="flex mb-4">
-                                    {[...Array(5)].map((_, j) => (
-                                        <Star key={j} size={16} className={j < t.stars ? 'text-yellow-400 fill-yellow-400' : 'text-slate-200'} />
-                                    ))}
-                                </div>
-                                <p className="text-slate-600 italic mb-6">"{t.quote}"</p>
-                                <p className="font-bold text-slate-900">— {t.name}</p>
-                            </motion.div>
-                        ))}
-                    </motion.div>
-                </div>
-            </div>
+
+
         </section>
     );
 };
