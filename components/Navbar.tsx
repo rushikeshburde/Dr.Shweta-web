@@ -13,31 +13,32 @@ const Navbar: React.FC = () => {
     }));
 
     return (
-        <div style={{ position: 'relative' }}>
-            {/* Standalone logo, separate from the nav pills */}
+        <div style={{ position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center', width: '100%', paddingLeft: '30px', paddingRight: '1.5rem', gap: '20px' }}>
+            {/* Logo positioned next to navbar */}
             <img
                 src={logo}
                 alt="Dr. Shweta Logo"
                 style={{
-                    position: 'absolute',
-                    left: '1.5rem',
-                    top: '1em',
-                    height: '120px',
+                    height: '150px',
                     width: 'auto',
                     zIndex: 100,
                     objectFit: 'contain',
+                    flexShrink: 0,
+                    filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.1))',
                 }}
             />
-            <PillNav
-                items={navItems}
-                activeHref={location.pathname}
-                ease="power2.easeOut"
-                baseColor="#fb7185"
-                pillColor="#ffffff"
-                hoveredPillTextColor="#1e293b"
-                pillTextColor="#1e293b"
-                initialLoadAnimation={true}
-            />
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0' }}>
+                <PillNav
+                    items={navItems}
+                    activeHref={location.pathname}
+                    ease="power2.easeOut"
+                    baseColor="#fb7185"
+                    pillColor="#ffffff"
+                    hoveredPillTextColor="#1e293b"
+                    pillTextColor="#1e293b"
+                    initialLoadAnimation={true}
+                />
+            </div>
         </div>
     );
 };

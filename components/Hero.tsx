@@ -39,7 +39,7 @@ const Hero = () => {
                     </div>
                     <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-slate-900 mb-6">
                         Homeopath <br />
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-blue-600">
+                        <span style={{ color: '#fb7185' }}>
                             Mind
                         </span> -Body Healing specialist
                     </h1>
