@@ -156,7 +156,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                                 {
                                     icon: <Mail className="w-7 h-7" />,
                                     title: 'Email Us',
-                                    lines: ['drshweta@mindbodyhealing.in', 'We reply within 24 hours'],
+                                    lines: ['connect@drshwetaempowers.com', 'We reply within 24 hours'],
                                 },
                                 {
                                     icon: <MapPin className="w-7 h-7" />,
