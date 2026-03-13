@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight, MessageCircle, ShieldCheck } from 'lucide-react';
 import Button from './ui/Button';
@@ -53,9 +54,9 @@ const Hero = () => {
  </div> */}
 
                     <div className="flex flex-col sm:flex-row gap-4 mb-12">
-                        <a href="#appointment">
+                        <Link to="/appointment">
                             <BookAppointmentButton>Book Appointment</BookAppointmentButton>
-                        </a>
+                        </Link>
                         <Button variant="secondary" size="lg" icon={<MessageCircle size={20} />}>WhatsApp Now</Button>
                     </div>
 

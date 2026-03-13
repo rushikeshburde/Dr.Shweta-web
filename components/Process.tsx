@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import styled from 'styled-components';
 import { PROCESS_STEPS } from '../constants';
@@ -106,7 +107,7 @@ const Process = () => {
       </div>
 
       {/* ── ORIGINAL STEP CARDS ──────────────────────────────── */}
-      <div 
+      <div
         className="py-20 overflow-hidden relative bg-cover bg-center"
         style={{
           backgroundImage: "url('/background.jpg')",
@@ -188,8 +189,8 @@ const Process = () => {
             >
               <div className="rounded-3xl overflow-hidden shadow-2xl">
                 <img
-                  src="https://images.unsplash.com/photo-1620736775628-5a487fbc2e40?auto=format&fit=crop&w=900&q=80"
-                  alt="Healing consultation"
+                  src="/shweta.jpg"
+                  alt="Dr. Shweta Dubey"
                   className="w-full h-96 object-cover"
                 />
               </div>
@@ -221,13 +222,12 @@ const Process = () => {
                   </motion.div>
                 ))}
               </div>
-              <motion.a
-                whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }}
-                href="#appointment"
+              <Link
+                to="/appointment"
                 className="inline-flex items-center gap-2 mt-10 bg-gradient-to-r from-primary-500 to-rose-400 text-white font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl transition-shadow"
               >
                 Start My Journey <ArrowRight size={18} />
-              </motion.a>
+              </Link>
             </motion.div>
           </div>
         </div>
@@ -248,13 +248,12 @@ const Process = () => {
           <p className="text-white/80 text-lg mb-8 max-w-lg mx-auto">
             Book your first consultation today and experience the difference of truly personalised, root-cause healing.
           </p>
-          <motion.a
-            whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }}
-            href="#appointment"
+          <Link
+            to="/appointment"
             className="inline-block bg-white text-primary-600 font-bold py-4 px-10 rounded-full shadow-lg text-lg hover:bg-primary-50 transition-colors"
           >
             Book Appointment
-          </motion.a>
+          </Link>
         </div>
       </div>
     </section>
