@@ -233,29 +233,6 @@ const Process = () => {
         </div>
       </div>
 
-      {/* ── FLOWER CTA BANNER ────────────────────────────────── */}
-      <div className="py-20 bg-gradient-to-r from-primary-600 to-rose-500 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10 text-7xl flex gap-10 items-center justify-center flex-wrap pointer-events-none select-none">
-          {['🌸', '🌺', '🌼', '🌹', '🌻'].map((f, i) => <span key={i}>{f}</span>)}
-        </div>
-        <div className="container mx-auto px-4 text-center text-white relative z-10">
-          <motion.h3
-            initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
-            className="text-4xl font-bold mb-4"
-          >
-            Healing Is a Journey — Let's Walk It Together
-          </motion.h3>
-          <p className="text-white/80 text-lg mb-8 max-w-lg mx-auto">
-            Book your first consultation today and experience the difference of truly personalised, root-cause healing.
-          </p>
-          <Link
-            to="/appointment"
-            className="inline-block bg-white text-primary-600 font-bold py-4 px-10 rounded-full shadow-lg text-lg hover:bg-primary-50 transition-colors"
-          >
-            Book Appointment
-          </Link>
-        </div>
-      </div>
     </section>
   );
 };

@@ -150,7 +150,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                             {[
                                 {
                                     icon: <Phone className="w-7 h-7" />,
-                                    title: 'Call or WhatsApp',
+                                    title: 'Call Us',
                                     lines: ['+91 98765 43210', 'Available Mon–Sat, 10am–7pm'],
                                 },
                                 {
@@ -301,7 +301,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                                         />
                                         <InputGroup
                                             icon={<Phone size={18} />}
-                                            placeholder="Phone / WhatsApp *"
+                                            placeholder="Phone Number *"
                                             name="phone"
                                             value={formState.phone}
                                             onChange={handleChange}
@@ -381,37 +381,6 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                 </div>
             </div>
 
-            {/* ── FINAL FLOWER BANNER ──────────────────────────────── */}
-            <div className="py-16 bg-gradient-to-r from-primary-600 to-rose-500 relative overflow-hidden">
-                <div className="absolute inset-0 opacity-10 text-7xl flex gap-10 items-center justify-center flex-wrap pointer-events-none select-none">
-                    {['🌸', '🌺', '🌼', '🌹', '🌻'].map((f, i) => <span key={i}>{f}</span>)}
-                </div>
-                <div className="container mx-auto px-4 text-center text-white relative z-10">
-                    <motion.h3
-                        initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
-                        className="text-3xl font-bold mb-3"
-                    >
-                        Your Health Transformation Starts Here
-                    </motion.h3>
-                    <p className="text-white/80 mb-6">Take the first step. Reach out today.</p>
-                    <div className="flex flex-wrap justify-center gap-4">
-                        <motion.a
-                            whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }}
-                            href="tel:+919876543210"
-                            className="inline-block bg-white text-primary-600 font-bold py-3 px-8 rounded-full shadow-lg text-base hover:bg-primary-50 transition-colors"
-                        >
-                            📞 Call Now
-                        </motion.a>
-                        <motion.a
-                            whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }}
-                            href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
-                            className="inline-block bg-green-500 text-white font-bold py-3 px-8 rounded-full shadow-lg text-base hover:bg-green-400 transition-colors"
-                        >
-                            💬 WhatsApp
-                        </motion.a>
-                    </div>
-                </div>
-            </div>
         </section>
     );
 };

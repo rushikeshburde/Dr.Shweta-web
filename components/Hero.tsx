@@ -57,7 +57,6 @@ const Hero = () => {
                         <Link to="/appointment">
                             <BookAppointmentButton>Book Appointment</BookAppointmentButton>
                         </Link>
-                        <Button variant="secondary" size="lg" icon={<MessageCircle size={20} />}>WhatsApp Now</Button>
                     </div>
 
                     {/* Stats */}
