@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { SERVICES } from '../constants';
@@ -154,13 +155,12 @@ const Services = () => {
                     <p className="text-white/80 text-lg mb-8 max-w-lg mx-auto">
                         Book a personalised consultation with Dr. Shweta Dubey today and take the first step toward lasting wellness.
                     </p>
-                    <motion.a
-                        whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }}
-                        href="#appointment"
+                    <Link
+                        to="/appointment"
                         className="inline-block bg-white text-primary-600 font-bold py-4 px-10 rounded-full shadow-lg text-lg hover:bg-primary-50 transition-colors"
                     >
                         Book Appointment
-                    </motion.a>
+                    </Link>
                 </div>
             </div>
 

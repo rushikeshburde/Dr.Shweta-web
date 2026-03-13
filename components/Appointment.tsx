@@ -69,7 +69,12 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
             setErrors(validationErrors);
             return;
         }
-        setSubmitted(true);
+        // Build Calendly URL with name & email prefilled
+        const params = new URLSearchParams({
+            name: formState.name,
+            email: formState.email,
+        });
+        window.open(`https://calendly.com/drshweta-empowers/30min?${params.toString()}`, '_blank');
     };
 
     const handleReset = () => {
@@ -189,10 +194,10 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                     <div className="grid lg:grid-cols-2 gap-12 items-center">
 
                         {/* Info Side */}
-                        <div className="text-white">
-                            <h2 className="text-white/80 font-semibold tracking-wide uppercase mb-3">Book Appointment</h2>
+                        <div className="text-slate-900">
+                            <h2 className="text-slate-500 font-semibold tracking-wide uppercase mb-3">Book Appointment</h2>
                             <h3 className="text-4xl md:text-5xl font-bold mb-6">Ready to Prioritise Your Health?</h3>
-                            <p className="text-white/80 text-lg mb-8 max-w-lg">
+                            <p className="text-slate-600 text-lg mb-8 max-w-lg">
                                 Schedule a consultation with Dr. Shweta Dubey today. We offer flexible in-person and online sessions to suit your schedule.
                             </p>
                             <div className="space-y-5 mb-8">
@@ -202,29 +207,29 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                                     { icon: <CheckCircle className="w-5 h-5" />, label: 'Online & In-Person', val: 'Flexible modes available' },
                                 ].map((item, i) => (
                                     <div key={i} className="flex items-center gap-4">
-                                        <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">
+                                        <div className="w-10 h-10 rounded-full bg-primary-100 flex items-center justify-center text-primary-600">
                                             {item.icon}
                                         </div>
                                         <div>
-                                            <div className="text-sm text-white/60">{item.label}</div>
-                                            <div className="font-semibold">{item.val}</div>
+                                            <div className="text-sm text-slate-500">{item.label}</div>
+                                            <div className="font-semibold text-slate-900">{item.val}</div>
                                         </div>
                                     </div>
                                 ))}
                             </div>
                             {/* Programmes */}
-                            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
-                                <h4 className="font-bold text-lg mb-4">Featured Programmes</h4>
+                            <div className="bg-slate-50 rounded-2xl p-6 border border-slate-200">
+                                <h4 className="font-bold text-lg mb-4 text-slate-900">Featured Programmes</h4>
                                 {[
                                     { name: '21-Day Reset Programme', desc: 'Jumpstart your healing with intensive, personalised care.' },
                                     { name: '90-Day Transformation', desc: 'Deep, lasting healing for chronic conditions.' },
                                     { name: 'Mind-Body Deep Dive', desc: 'Resolve emotional roots of physical illness.' },
                                 ].map((prog, i) => (
                                     <div key={i} className="flex items-start gap-3 mb-3">
-                                        <ArrowRight className="w-4 h-4 mt-1 text-primary-200 flex-shrink-0" />
+                                        <ArrowRight className="w-4 h-4 mt-1 text-primary-500 flex-shrink-0" />
                                         <div>
-                                            <p className="font-semibold text-sm">{prog.name}</p>
-                                            <p className="text-white/60 text-xs">{prog.desc}</p>
+                                            <p className="font-semibold text-sm text-slate-900">{prog.name}</p>
+                                            <p className="text-slate-500 text-xs">{prog.desc}</p>
                                         </div>
                                     </div>
                                 ))}
@@ -363,7 +368,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                                     </div>
 
                                     <Button className="w-full justify-center text-lg shadow-xl shadow-primary-500/20">
-                                        Submit Request
+                                        📅 Book My Slot on Calendly
                                     </Button>
 
                                     <p className="text-xs text-slate-400 text-center">

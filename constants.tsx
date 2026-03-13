@@ -8,7 +8,7 @@ export const NAV_LINKS = [
   { name: 'Services', href: '/services' },
   { name: 'Process', href: '/process' },
   { name: 'Reviews', href: '/testimonials' },
-  { name: 'Contact', href: '/contact' },
+  { name: 'Book Appointment', href: '/appointment' },
 ];
 
 export const STATS: Stat[] = [
