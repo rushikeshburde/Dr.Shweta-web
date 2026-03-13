@@ -13,7 +13,7 @@ const Footer = () => {
               <img
                 src="logo dr.png"
                 alt="Dr. Shweta Logo"
-                className="h-16 w-auto object-contain"
+                className="h-24 w-auto object-contain"
               />
               <span className="text-lg md:text-xl font-bold text-white">DR.Shweta Dubey</span>
             </div>
