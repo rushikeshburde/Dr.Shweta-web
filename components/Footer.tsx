@@ -1,5 +1,7 @@
-import React from 'react';
+import { Link } from 'react-router-dom';
 import { Facebook, Twitter, Instagram, Linkedin, MapPin, Phone, Mail, Clock } from 'lucide-react';
+
+const logo = '/logo dr.png';
 
 const Footer = () => {
   return (
@@ -9,14 +11,13 @@ const Footer = () => {
 
           {/* Brand */}
           <div>
-
-            <div className="bg-white p-0.5 rounded-lg mb-6 inline-block">
+            <Link to="/" className="inline-block mb-6">
               <img
-                src="/logo dr.png"
+                src={logo}
                 alt="Dr. Shweta Logo"
-                className="h-24 w-auto object-contain"
+                className="h-20 w-auto object-contain brightness-0 invert"
               />
-            </div>
+            </Link>
             <p className="mb-6 text-slate-400">
               Providing world-class healthcare with a focus on patient comfort and advanced medical treatments.
             </p>
@@ -65,16 +66,13 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex justify-between">
                 <span>Mon - Fri</span>
-                <span className="text-white">8:00 AM - 8:00 PM</span>
+                <span className="text-white">12:00 PM - 2:00 PM</span>
               </li>
               <li className="flex justify-between">
-                <span>Saturday</span>
-                <span className="text-white">9:00 AM - 6:00 PM</span>
+                <span>Sat - Sun</span>
+                <span className="text-white">12:00 PM - 5:00 PM</span>
               </li>
-              <li className="flex justify-between">
-                <span>Sunday</span>
-                <span className="text-primary-500">Emergency Only</span>
-              </li>
+
             </ul>
           </div>
         </div>

@@ -189,7 +189,7 @@ const Process = () => {
             >
               <div className="rounded-3xl overflow-hidden shadow-2xl">
                 <img
-                  src="/shweta.jpg"
+                  src="/shweta.png"
                   alt="Dr. Shweta Dubey"
                   className="w-full h-96 object-cover"
                 />

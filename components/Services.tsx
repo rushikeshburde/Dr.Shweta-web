@@ -94,9 +94,9 @@ const Services = () => {
                                     </div>
                                     <h4 className="text-xl font-bold text-slate-900 mb-3 capitalize">{service.title}</h4>
                                     <p className="text-slate-600 mb-6 leading-relaxed">{service.description}</p>
-                                    <button className="flex items-center gap-1 text-primary-600 font-medium group-hover:gap-2 transition-all">
+                                    <Link to="/appointment" className="flex items-center gap-1 text-primary-600 font-medium group-hover:gap-2 transition-all">
                                         Learn More <ArrowRight size={16} />
-                                    </button>
+                                    </Link>
                                 </div>
                             </motion.div>
                         ))}
