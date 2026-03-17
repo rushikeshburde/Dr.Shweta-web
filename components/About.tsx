@@ -167,7 +167,7 @@ const About = ({ showHeroBanner = true }: { showHeroBanner?: boolean }) => {
                     ))}
                 </div>
                 <motion.div
-                    variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}
+                    variants={stagger} initial="show" animate="show"
                     className="container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white relative z-10"
                 >
                     {[

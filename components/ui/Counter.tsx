@@ -14,7 +14,7 @@ const Counter: React.FC<CounterProps> = ({ value, duration = 2, suffix = '' }) =
     damping: 50,
     stiffness: 100,
   });
-  const isInView = useInView(ref, { once: true, margin: "-50px" });
+  const isInView = useInView(ref, { once: true, margin: "0px" });
 
   useEffect(() => {
     if (isInView) {

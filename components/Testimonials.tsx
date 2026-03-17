@@ -86,7 +86,7 @@ const Testimonials = ({ showMoreStories = true }: { showMoreStories?: boolean })
             {/* ── STATS BAR ────────────────────────────────────────── */}
             <div className="py-10 bg-gradient-to-r from-primary-600 to-rose-500">
                 <motion.div
-                    variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}
+                    variants={stagger} initial="show" animate="show"
                     className="container mx-auto px-4 grid grid-cols-1 sm:grid-cols-3 gap-8 text-center text-white"
                 >
                     {[
