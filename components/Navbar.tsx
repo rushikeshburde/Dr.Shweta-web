@@ -13,35 +13,30 @@ const Navbar: React.FC = () => {
     }));
 
     return (
-        <div style={{ position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center', width: '100%', paddingLeft: '30px', paddingRight: '1.5rem', gap: '20px' }}>
-            {/* Logo positioned next to navbar */}
-            <Link to="/" style={{ display: 'flex', alignItems: 'center' }}>
-                <img
-                    src={logo}
-                    alt="Dr. Shweta Logo"
-                    style={{
-                        height: '150px',
-                        width: 'auto',
-                        zIndex: 100,
-                        objectFit: 'contain',
-                        flexShrink: 0,
-                        filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.1))',
-                    }}
-                />
-            </Link>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0' }}>
-                <PillNav
-                    items={navItems}
-                    activeHref={location.pathname}
-                    ease="power2.easeOut"
-                    baseColor="#fb7185"
-                    pillColor="#ffffff"
-                    hoveredPillTextColor="#1e293b"
-                    pillTextColor="#1e293b"
-                    initialLoadAnimation={true}
-                />
+        <nav className="w-full z-[1000] bg-white/80 backdrop-blur-md md:bg-transparent md:backdrop-blur-none">
+            <div className="relative flex items-center justify-between md:justify-center w-full px-4 md:px-12 py-3 md:py-0 gap-4 md:gap-8 max-w-[1600px] mx-auto">
+                {/* Logo positioned next to navbar */}
+                <Link to="/" className="flex items-center flex-shrink-0 z-[1002]">
+                    <img
+                        src={logo}
+                        alt="Dr. Shweta Logo"
+                        className="h-12 sm:h-14 md:h-24 lg:h-32 w-auto object-contain filter drop-shadow-sm md:drop-shadow-md"
+                    />
+                </Link>
+                <div className="flex items-center z-[1002]">
+                    <PillNav
+                        items={navItems}
+                        activeHref={location.pathname}
+                        ease="power2.easeOut"
+                        baseColor="#fb7185"
+                        pillColor="#ffffff"
+                        hoveredPillTextColor="#1e293b"
+                        pillTextColor="#1e293b"
+                        initialLoadAnimation={true}
+                    />
+                </div>
             </div>
-        </div>
+        </nav>
     );
 };
 

@@ -13,7 +13,7 @@ const Hero = () => {
     const opacity = useTransform(scrollY, [0, 400], [1, 0]);
 
     return (
-        <section id="hero" className="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <section id="hero" className="relative min-h-[90vh] md:min-h-screen flex items-center pt-24 md:pt-20 overflow-hidden">
             {/* Background Parallax */}
             <motion.div
                 style={{ y }}
@@ -38,11 +38,11 @@ const Hero = () => {
                     <div className="inline-block px-4 py-2 bg-primary-100 text-primary-600 rounded-full text-sm font-semibold mb-6">
 
                     </div>
-                    <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-slate-900 mb-6">
-                        Homeopath <br />
+                    <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-slate-900 mb-6">
+                        Homeopath <br className="hidden sm:block" />
                         <span style={{ color: '#fb7185' }}>
                             Mind
-                        </span> -Body Healing specialist
+                        </span>-Body Healing specialist
                     </h1>
                     <p className="text-lg md:text-xl text-slate-600 mb-8 max-w-xl">
                         Experience gentle and effective homeopathic care designed to heal your body and mind naturally.

@@ -123,7 +123,7 @@ const Process = () => {
             <h3 className="text-4xl font-bold text-slate-900">Your Recovery at a Glance</h3>
           </div>
           <div className="relative">
-            <div className="flex flex-wrap justify-center gap-8 relative z-10 w-full">
+            <div className="grid grid-cols-2 md:flex md:flex-wrap justify-center gap-4 md:gap-8 relative z-10 w-full max-w-4xl mx-auto px-2">
               {PROCESS_STEPS.map((step, index) => (
                 <StyledWrapper key={index}>
                   <div className="card">
@@ -252,6 +252,31 @@ const StyledWrapper = styled.div`
     border: 2px solid #ffffff;
     position: relative;
     overflow: hidden;
+  }
+
+  @media (max-width: 768px) {
+    .card {
+      width: 100%;
+      height: 240px;
+      min-width: unset;
+    }
+    .img svg {
+      width: 40px;
+      height: 40px;
+    }
+    .textBox {
+      gap: 8px;
+    }
+    .textBox > .head {
+      font-size: 14px;
+    }
+    .textBox > .desc {
+      font-size: 11px;
+      line-height: 1.2;
+    }
+    .textBox > span {
+      font-size: 9px;
+    }
   }
   .img {
     height: 30%;

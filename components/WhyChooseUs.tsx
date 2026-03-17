@@ -126,10 +126,13 @@ const StyledWrapper = styled.div`
   
   @media (max-width: 768px) {
     .glass-container .glass {
-        margin: 0 10px;
-        transform: rotate(0deg);
-        width: 300px;
-        height: 280px;
+        margin: 0;
+        transform: rotate(0deg) !important;
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        min-height: 250px;
+        padding-bottom: 70px; /* space for the absolute before element */
     }
   }
 

@@ -91,7 +91,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
             {/* ── HERO ─────────────────────────────────────────────── */}
             {showHeroBanner && (
                 <div
-                    className="relative py-28 bg-cover bg-center"
+                    className="relative py-16 md:py-28 bg-cover bg-center"
                     style={{
                         backgroundImage:
                             "url('https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=1600&q=80')",
