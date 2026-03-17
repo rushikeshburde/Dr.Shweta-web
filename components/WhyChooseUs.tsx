@@ -84,8 +84,10 @@ const StyledWrapper = styled.div`
   }
 
   /* Prevent row wrapping on hover by keeping the container wide enough */
-  .glass-container {
-      flex-wrap: nowrap;
+  @media (min-width: 1024px) {
+    .glass-container {
+        flex-wrap: nowrap;
+    }
   }
 
   .glass-container .glass {
@@ -113,43 +115,70 @@ const StyledWrapper = styled.div`
   /* Responsive margin adjustments for smaller screens */
   @media (max-width: 1024px) {
     .glass-container {
-       flex-wrap: wrap; /* allow wrapping on smaller screens */
+       flex-wrap: wrap;
+       gap: 20px;
+       justify-content: center;
+       align-items: stretch;
     }
-    .glass-container .glass {
-        margin: 0 -20px;
-        transform: rotate(calc(var(--r) * 0.5deg));
-    }
-    .glass-container:hover .glass {
-        margin: 0 10px;
-    }
-  }
-  
-  @media (max-width: 768px) {
     .glass-container .glass {
         margin: 0;
         transform: rotate(0deg) !important;
-        width: 100%;
-        max-width: 320px;
-        height: auto;
-        min-height: 250px;
-        padding-bottom: 70px; /* space for the absolute before element */
+        width: calc(50% - 20px);
+        min-width: 280px;
+        height: 280px;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .glass-container .glass {
+        width: calc(50% - 10px);
+        min-width: unset;
+        height: 240px;
+        padding-bottom: 50px;
+    }
+    .glass-container .glass::before {
+      height: 50px;
+      font-size: 14px;
+    }
+    .icon-wrapper svg {
+      width: 40px;
+      height: 40px;
     }
   }
 
-  /* Hover Effects */
-  .glass-container:hover .glass {
-    transform: rotate(0deg) translateY(-20px);
-    margin: 0 20px;
-    z-index: 2;
-    box-shadow: 0 25px 45px rgba(242, 183, 172, 0.4);
-    background: linear-gradient(135deg, rgba(242, 183, 172, 0.95) 0%, rgba(242, 183, 172, 0.7) 100%);
+  /* Hover Effects - Restrict layout shifts to laptop only */
+  @media (min-width: 1024px) {
+    .glass-container:hover .glass {
+      transform: rotate(0deg) translateY(-20px);
+      margin: 0 20px;
+      z-index: 2;
+      box-shadow: 0 25px 45px rgba(242, 183, 172, 0.4);
+      background: linear-gradient(135deg, rgba(242, 183, 172, 0.95) 0%, rgba(242, 183, 172, 0.7) 100%);
+    }
+    
+    .glass-container .glass:hover {
+      transform: rotate(0deg) translateY(-30px) scale(1.05);
+      z-index: 10;
+      box-shadow: 0 30px 50px rgba(242, 183, 172, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+    }
   }
-  
-  .glass-container .glass:hover {
-    transform: rotate(0deg) translateY(-30px) scale(1.05);
-    z-index: 10;
-    box-shadow: 0 30px 50px rgba(242, 183, 172, 0.5);
-    border: 1px solid rgba(255, 255, 255, 0.8);
+
+  /* Mobile/Tablet Hover Effects - No layout shifts */
+  @media (max-width: 1023px) {
+    .glass-container .glass:hover {
+      transform: scale(1.02);
+      z-index: 10;
+      box-shadow: 0 15px 35px rgba(242, 183, 172, 0.4);
+      background: linear-gradient(135deg, rgba(242, 183, 172, 0.95) 0%, rgba(242, 183, 172, 0.7) 100%);
+    }
+
+    /* Move icon higher on mobile to avoid overlapping with text */
+    .glass-container .glass:hover .icon-wrapper {
+      transform: translateY(-50px) scale(0.9);
+      color: #000000;
+      filter: none;
+    }
   }
 
   /* Title / Footer area */
