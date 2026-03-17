@@ -85,24 +85,26 @@ const Process = () => {
           </motion.div>
         ))}
         <div className="container mx-auto px-4 relative z-10 text-center">
-          <motion.p
-            initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
-            className="text-slate-900 font-semibold tracking-widest uppercase mb-3"
-          >
-            How It Works
-          </motion.p>
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
-            className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight"
-          >
-            Your Journey to Complete Recovery
-          </motion.h1>
-          <motion.p
-            initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}
-            className="mt-6 text-lg text-slate-600 max-w-xl mx-auto"
-          >
-            A thoughtful, step-by-step healing process designed to identify root causes and restore your body's natural balance.
-          </motion.p>
+          <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-2xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none">
+            <motion.p
+              initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
+              className="text-slate-900 font-semibold tracking-widest uppercase mb-3"
+            >
+              How It Works
+            </motion.p>
+            <motion.h1
+              initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
+              className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight"
+            >
+              Your Journey to Complete Recovery
+            </motion.h1>
+            <motion.p
+              initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}
+              className="mt-6 text-lg text-slate-600 max-w-xl mx-auto"
+            >
+              A thoughtful, step-by-step healing process designed to identify root causes and restore your body's natural balance.
+            </motion.p>
+          </div>
         </div>
       </div>
 
@@ -123,7 +125,7 @@ const Process = () => {
             <h3 className="text-4xl font-bold text-slate-900">Your Recovery at a Glance</h3>
           </div>
           <div className="relative">
-            <div className="grid grid-cols-2 md:flex md:flex-wrap justify-center gap-4 md:gap-8 relative z-10 w-full max-w-4xl mx-auto px-2">
+            <div className="grid grid-cols-2 lg:grid-cols-4 justify-center gap-4 md:gap-8 relative z-10 w-full max-w-2xl lg:max-w-6xl mx-auto px-2">
               {PROCESS_STEPS.map((step, index) => (
                 <StyledWrapper key={index}>
                   <div className="card">
@@ -152,8 +154,10 @@ const Process = () => {
         <div className="absolute inset-0 bg-slate-50/92" />
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
-            <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">Deep Dive</h2>
-            <h3 className="text-4xl font-bold text-slate-900">Our 6-Step Healing Pathway</h3>
+            <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none">
+              <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">Deep Dive</h2>
+              <h3 className="text-4xl font-bold text-slate-900">Our 6-Step Healing Pathway</h3>
+            </div>
           </div>
           <motion.div
             variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}

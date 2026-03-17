@@ -39,18 +39,20 @@ const About = ({ showHeroBanner = true }: { showHeroBanner?: boolean }) => {
                         </motion.div>
                     ))}
                     <div className="container mx-auto px-4 relative z-10 text-center">
-                        <motion.p
-                            initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
-                            className="text-slate-900 font-semibold tracking-widest uppercase mb-3"
-                        >
-                            About The Doctor
-                        </motion.p>
-                        <motion.h1
-                            initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
-                            className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight"
-                        >
-                            Healing <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-rose-400">Mind</span> & Body, Naturally
-                        </motion.h1>
+                        <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-2xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none">
+                            <motion.p
+                                initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
+                                className="text-slate-900 font-semibold tracking-widest uppercase mb-3"
+                            >
+                                About The Doctor
+                            </motion.p>
+                            <motion.h1
+                                initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
+                                className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight"
+                            >
+                                Healing <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-rose-400">Mind</span> & Body, Naturally
+                            </motion.h1>
+                        </div>
                     </div>
                 </div>
             )}
@@ -88,15 +90,17 @@ const About = ({ showHeroBanner = true }: { showHeroBanner?: boolean }) => {
 
                         {/* Content */}
                         <motion.div variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}>
-                            {showHeroBanner && (
-                                <motion.h2 variants={fadeUp} className="text-slate-900 font-semibold tracking-wide uppercase mb-3">
-                                    Our Story
-                                </motion.h2>
-                            )}
-                            <motion.h3 variants={fadeUp} className="text-4xl font-bold text-slate-900 mb-6">
-                                Dedicated to Your Health & Inner Balance
-                            </motion.h3>
-                            <motion.p variants={fadeUp} className="text-slate-600 mb-6 leading-relaxed text-lg">
+                            <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none mb-8 lg:mb-0">
+                                {showHeroBanner && (
+                                    <motion.h2 variants={fadeUp} className="text-slate-900 font-semibold tracking-wide uppercase mb-3">
+                                        Our Story
+                                    </motion.h2>
+                                )}
+                                <motion.h3 variants={fadeUp} className="text-4xl font-bold text-slate-900">
+                                    Dedicated to Your Health & Inner Balance
+                                </motion.h3>
+                            </div>
+                            <motion.p variants={fadeUp} className="text-slate-600 mb-6 leading-relaxed text-lg mt-6">
                                 Dr. Shweta Dubey is an integrative healing practitioner who combines medicinal treatment with advanced mind-conditioning techniques to address diseases at their root cause. Her approach goes beyond symptom management — focusing on understanding the emotional, neurological, and physiological factors influencing health.
                             </motion.p>
                             <motion.p variants={fadeUp} className="text-slate-600 mb-8 leading-relaxed">
@@ -124,8 +128,10 @@ const About = ({ showHeroBanner = true }: { showHeroBanner?: boolean }) => {
                 <div className="absolute inset-0 bg-slate-50/90" />
                 <div className="container mx-auto px-4 relative z-10">
                     <div className="text-center mb-16">
-                        <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">Our Philosophy</h2>
-                        <h3 className="text-4xl font-bold text-slate-900">The Pillars of Healing</h3>
+                        <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none">
+                            <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">Our Philosophy</h2>
+                            <h3 className="text-4xl font-bold text-slate-900">The Pillars of Healing</h3>
+                        </div>
                     </div>
                     <motion.div
                         variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}

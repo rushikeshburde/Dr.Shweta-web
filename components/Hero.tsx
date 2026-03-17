@@ -30,7 +30,6 @@ const Hero = () => {
             <div className="container mx-auto px-4 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
                 {/* Text Content */}
                 <motion.div
-                    style={{ opacity }}
                     initial={{ opacity: 0, x: -50 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.8 }}
@@ -112,18 +111,7 @@ const Hero = () => {
                 </motion.div>
             </div>
 
-            {/* Scroll Down Indicator */}
-            <motion.div
-                animate={{ y: [0, 10, 0] }}
-                transition={{ duration: 2, repeat: Infinity }}
-                className="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center cursor-pointer"
-                onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
-            >
-                <span className="text-xs font-medium text-slate-500 mb-2 tracking-widest uppercase">Scroll Down</span>
-                <div className="w-6 h-10 border-2 border-slate-400 rounded-full flex justify-center p-1">
-                    <div className="w-1.5 h-1.5 bg-primary-500 rounded-full animate-bounce" />
-                </div>
-            </motion.div>
+
         </section>
     );
 };
