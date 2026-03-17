@@ -173,9 +173,11 @@ const StyledWrapper = styled.div`
       background: linear-gradient(135deg, rgba(242, 183, 172, 0.95) 0%, rgba(242, 183, 172, 0.7) 100%);
     }
 
-    /* Move icon higher on mobile to avoid overlapping with text */
+    /* Hide icons on mobile when card is opened (hovered/clicked) to show only text */
     .glass-container .glass:hover .icon-wrapper {
-      transform: translateY(-50px) scale(0.9);
+      transform: translateY(-50px) scale(0);
+      opacity: 0;
+      visibility: hidden;
       color: #000000;
       filter: none;
     }

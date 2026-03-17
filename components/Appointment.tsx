@@ -185,7 +185,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
 
             {/* ── APPOINTMENT FORM ─────────────────────────────────── */}
             <div
-                className="py-24 relative bg-cover bg-center"
+                className="py-16 md:py-24 relative bg-cover bg-center"
                 style={{ backgroundImage: 'url("/formb.jpg")' }}
             >
                 <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl -mr-20 -mt-20" />
@@ -218,7 +218,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                                 ))}
                             </div>
                             {/* Programmes */}
-                            <div className="bg-slate-50 rounded-2xl p-6 border border-slate-200">
+                            <div className="bg-slate-50 rounded-2xl p-4 md:p-6 border border-slate-200">
                                 <h4 className="font-bold text-lg mb-4 text-slate-900">Featured Programmes</h4>
                                 {[
                                     { name: '21-Day Reset Programme', desc: 'Jumpstart your healing with intensive, personalised care.' },
@@ -227,7 +227,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                                 ].map((prog, i) => (
                                     <div key={i} className="flex items-start gap-3 mb-3">
                                         <ArrowRight className="w-4 h-4 mt-1 text-primary-500 flex-shrink-0" />
-                                        <div>
+                                        <div className="flex-1">
                                             <p className="font-semibold text-sm text-slate-900">{prog.name}</p>
                                             <p className="text-slate-500 text-xs">{prog.desc}</p>
                                         </div>
@@ -240,7 +240,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                         <motion.div
                             initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="bg-white rounded-3xl p-8 shadow-2xl"
+                            className="bg-white rounded-3xl p-5 md:p-8 shadow-2xl mx-auto lg:mx-0 w-full max-w-2xl lg:max-w-none"
                         >
                             {submitted ? (
                                 /* ── SUCCESS STATE ── */
@@ -368,7 +368,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                                     </div>
 
                                     <Button className="w-full justify-center text-lg shadow-xl shadow-primary-500/20">
-                                        📅 Book My Slot on Calendly
+                                        Book My Slot
                                     </Button>
 
                                     <p className="text-xs text-slate-400 text-center">

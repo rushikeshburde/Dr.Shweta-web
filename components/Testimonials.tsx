@@ -63,13 +63,13 @@ const Testimonials = ({ showMoreStories = true }: { showMoreStories?: boolean })
                     <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-2xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none">
                         <motion.p
                             initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
-                            className="text-slate-900 font-semibold tracking-widest uppercase mb-3"
+                            className="text-slate-900 font-semibold tracking-widest uppercase mb-3 text-sm sm:text-base text-center"
                         >
                             Patient Reviews
                         </motion.p>
                         <motion.h1
                             initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
-                            className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight"
+                            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 leading-tight"
                         >
                             Stories of <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-rose-400">Transformation</span>
                         </motion.h1>
@@ -87,7 +87,7 @@ const Testimonials = ({ showMoreStories = true }: { showMoreStories?: boolean })
             <div className="py-10 bg-gradient-to-r from-primary-600 to-rose-500">
                 <motion.div
                     variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}
-                    className="container mx-auto px-4 grid grid-cols-3 gap-8 text-center text-white"
+                    className="container mx-auto px-4 grid grid-cols-1 sm:grid-cols-3 gap-8 text-center text-white"
                 >
                     {[
                         { icon: <Users className="w-6 h-6" />, value: '1500+', label: 'Happy Patients' },

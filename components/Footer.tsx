@@ -10,8 +10,8 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
 
           {/* Brand */}
-          <div>
-            <Link to="/" className="inline-block mb-6">
+          <div className="text-center md:text-left">
+            <Link to="/" className="inline-block mb-6 mx-auto md:mx-0">
               <img
                 src={logo}
                 alt="Dr. Shweta Logo"
@@ -21,7 +21,7 @@ const Footer = () => {
             <p className="mb-6 text-slate-400">
               Providing world-class healthcare with a focus on patient comfort and advanced medical treatments.
             </p>
-            <div className="flex space-x-4">
+            <div className="flex justify-center md:justify-start space-x-4">
               <SocialLink icon={<Facebook size={20} />} />
               <SocialLink icon={<Twitter size={20} />} />
               <SocialLink icon={<Instagram size={20} />} />
@@ -30,7 +30,7 @@ const Footer = () => {
           </div>
 
           {/* Quick Links */}
-          <div>
+          <div className="text-center md:text-left">
             <h4 className="text-white font-bold mb-6">Quick Links</h4>
             <ul className="space-y-3">
               <li><a href="#" className="hover:text-primary-400 transition-colors">About Us</a></li>
@@ -42,26 +42,26 @@ const Footer = () => {
           </div>
 
           {/* Contact */}
-          <div>
+          <div className="text-center md:text-left">
             <h4 className="text-white font-bold mb-6">Contact Us</h4>
             <ul className="space-y-4">
-              <li className="flex items-start gap-3">
+              <li className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
                 <MapPin className="text-primary-500 flex-shrink-0" size={20} />
                 <span>123 Medical Center Dr,<br /> Beverly Hills, CA 90210</span>
               </li>
-              <li className="flex items-center gap-3">
+              <li className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
                 <Phone className="text-primary-500 flex-shrink-0" size={20} />
                 <span>+91 98765 43210</span>
               </li>
-              <li className="flex items-center gap-3">
+              <li className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
                 <Mail className="text-primary-500 flex-shrink-0" size={20} />
-                <span>connect@drshwetaempowers.com</span>
+                <span className="break-all md:break-normal">connect@drshwetaempowers.com</span>
               </li>
             </ul>
           </div>
 
           {/* Hours */}
-          <div>
+          <div className="text-center md:text-left">
             <h4 className="text-white font-bold mb-6">Working Hours</h4>
             <ul className="space-y-3">
               <li className="flex justify-between">
