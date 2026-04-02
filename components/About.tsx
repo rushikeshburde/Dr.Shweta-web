@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Award, GraduationCap, Building, Leaf, Heart, Brain, ShieldCheck } from 'lucide-react';
+import { Award, GraduationCap, Building, Leaf, Heart, Brain, ShieldCheck, HeartPulse, Apple, Activity } from 'lucide-react';
 
 const fadeUp = {
     hidden: { opacity: 0, y: 40 },
@@ -101,8 +101,7 @@ const About = ({ showHeroBanner = true }: { showHeroBanner?: boolean }) => {
                                 </motion.h3>
                             </div>
                             <motion.p variants={fadeUp} className="text-slate-600 mb-6 leading-relaxed text-lg mt-6">
-                                Dr. Shweta Dubey is an integrative healing practitioner who combines medicinal treatment with advanced mind-conditioning techniques to address diseases at their root cause. Her approach goes beyond symptom management — focusing on understanding the emotional, neurological, and physiological factors influencing health.
-                            </motion.p>
+                                Dr. Shweta Dubey is an integrative healing practitioner with 18+ years of experience, combining homeopathy with mind-conditioning techniques to treat diseases at their root cause. Her approach focuses on emotional, neurological, and physiological factors, helping 1,500+ patients achieve holistic wellness.                            </motion.p>
                             <motion.p variants={fadeUp} className="text-slate-600 mb-8 leading-relaxed">
                                 With over 18 years of experience, she has helped 1,500+ patients rediscover wellness through personalized homeopathic care, emotional conflict resolution, and lifestyle guidance rooted in mind-body science.
                             </motion.p>
@@ -135,13 +134,14 @@ const About = ({ showHeroBanner = true }: { showHeroBanner?: boolean }) => {
                     </div>
                     <motion.div
                         variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}
-                        className="grid md:grid-cols-2 lg:grid-cols-4 gap-8"
+                        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8"
                     >
                         {[
-                            { icon: <Leaf className="w-8 h-8" />, title: 'Natural Remedies', desc: 'Pure homeopathic medicines crafted to stimulate the body\'s own healing intelligence.' },
-                            { icon: <Brain className="w-8 h-8" />, title: 'Mind Conditioning', desc: 'Cognitive techniques that rewire thought patterns for lasting mental clarity.' },
-                            { icon: <Heart className="w-8 h-8" />, title: 'Emotional Harmony', desc: 'Identifying and resolving hidden emotional conflicts that trigger physical illness.' },
-                            { icon: <ShieldCheck className="w-8 h-8" />, title: 'Preventive Wellness', desc: 'Epigenetic lifestyle guidance to prevent disease and enhance vitality long-term.' },
+                            { icon: <HeartPulse className="w-8 h-8" />, title: 'Emotional Conflict Identification (GNM)', desc: 'We identify the exact emotional conflict that triggered your illness. That\'s where real healing begins.' },
+                            { icon: <Leaf className="w-8 h-8" />, title: 'Mind Method Homeopathy', desc: 'Remedies matched to your unique self — mind, body and personality. Safe, natural and proven over 18+ years.' },
+                            { icon: <Brain className="w-8 h-8" />, title: 'Brain Rewiring & NLP', desc: 'We go into the subconscious — reshaping the beliefs and patterns that have been blocking your recovery.' },
+                            { icon: <Apple className="w-8 h-8" />, title: 'Personalised Diet & Nutrition', desc: 'A diet plan built for your body, condition and lifestyle — because food is your first medicine.' },
+                            { icon: <Activity className="w-8 h-8" />, title: 'Lifestyle & Movement Guide', desc: 'Comprehensive guidance on daily habits and movement to sustain your healing journey.' },
                         ].map((card, i) => (
                             <motion.div
                                 key={i} variants={fadeUp}
@@ -174,7 +174,7 @@ const About = ({ showHeroBanner = true }: { showHeroBanner?: boolean }) => {
                         { value: '18+', label: 'Years Experience' },
                         { value: '1500+', label: 'Happy Patients' },
                         { value: '100%', label: 'Natural Approach' },
-                        { value: '3', label: 'Specialized Certifications' },
+
                     ].map((stat, i) => (
                         <motion.div key={i} variants={fadeUp}>
                             <div className="text-5xl font-extrabold mb-2">{stat.value}</div>

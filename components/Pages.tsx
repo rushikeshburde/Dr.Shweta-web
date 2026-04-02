@@ -8,6 +8,7 @@ import Testimonials from './Testimonials';
 import Appointment from './Appointment';
 import FAQ from './FAQ';
 import WhyChooseUs from './WhyChooseUs';
+import ProblemSection from './ProblemSection';
 import Team from './Team';
 
 // Scroll to top on route change
@@ -22,6 +23,7 @@ export const HomePage = () => {
     return (
         <>
             <Hero />
+            <ProblemSection />
             <About showHeroBanner={false} />
             <Services />
             <Team />

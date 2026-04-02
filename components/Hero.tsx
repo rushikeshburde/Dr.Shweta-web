@@ -37,15 +37,45 @@ const Hero = () => {
                     <div className="inline-block px-4 py-2 bg-primary-100 text-primary-600 rounded-full text-sm font-semibold mb-6">
 
                     </div>
-                    <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-slate-900 mb-6">
-                        Homeopath <br className="hidden sm:block" />
-                        <span style={{ color: '#fb7185' }}>
-                            Mind
-                        </span>-Body Healing specialist
-                    </h1>
+                    <div
+                        className="inline-block mb-6 px-6 py-4 rounded-2xl relative overflow-hidden"
+                        style={{
+                            background: 'rgba(255, 240, 242, 0.38)',
+                            backdropFilter: 'blur(16px) saturate(1.4)',
+                            WebkitBackdropFilter: 'blur(16px) saturate(1.4)',
+                            border: '1px solid rgba(251, 182, 193, 0.45)',
+                            boxShadow: '0 4px 24px rgba(251, 113, 133, 0.12), 0 1px 8px rgba(0,0,0,0.04), inset 0 1px 0 rgba(255,255,255,0.7)',
+                        }}
+                    >
+                        {/* inner shimmer highlight */}
+                        <div style={{
+                            position: 'absolute', top: 0, left: 0, right: 0, height: '40%',
+                            background: 'linear-gradient(180deg, rgba(255,255,255,0.30) 0%, transparent 100%)',
+                            borderRadius: 'inherit', pointerEvents: 'none',
+                        }} />
+                        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight">
+                            <span style={{
+                                background: 'linear-gradient(135deg, #1e293b 0%, #475569 50%, #1e293b 100%)',
+                                WebkitBackgroundClip: 'text',
+                                WebkitTextFillColor: 'transparent',
+                                backgroundClip: 'text',
+                            }}>
+                                Homeopath{' '}
+                            </span>
+                            <br className="hidden sm:block" />
+                            <span style={{ color: '#fb7185' }}>Mind</span>
+                            <span style={{
+                                background: 'linear-gradient(135deg, #1e293b 0%, #475569 50%, #1e293b 100%)',
+                                WebkitBackgroundClip: 'text',
+                                WebkitTextFillColor: 'transparent',
+                                backgroundClip: 'text',
+                            }}>
+                                -Body Healing specialist
+                            </span>
+                        </h1>
+                    </div>
                     <p className="text-lg md:text-xl text-slate-600 mb-8 max-w-xl">
-                        Experience gentle and effective homeopathic care designed to heal your body and mind naturally.
-                    </p>
+                        Restoring balance, naturally. Expert homeopathic care for a healthier mind and a stronger body                    </p>
 
                     {/* <div className="flex flex-col sm:flex-row gap-4 mb-12">
  <Button size="lg" icon={<ArrowRight size={20} />}>Book Appointment</Button>

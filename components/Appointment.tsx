@@ -116,12 +116,46 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                         >
                             Get In Touch
                         </motion.p>
-                        <motion.h1
+
+                        {/* Glass heading container — same as Hero */}
+                        <motion.div
                             initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
-                            className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight"
+                            className="inline-block mb-4 px-6 py-4 rounded-2xl relative overflow-hidden"
+                            style={{
+                                background: 'rgba(255, 240, 242, 0.38)',
+                                backdropFilter: 'blur(16px) saturate(1.4)',
+                                WebkitBackdropFilter: 'blur(16px) saturate(1.4)',
+                                border: '1px solid rgba(251, 182, 193, 0.45)',
+                                boxShadow: '0 4px 24px rgba(251, 113, 133, 0.12), 0 1px 8px rgba(0,0,0,0.04), inset 0 1px 0 rgba(255,255,255,0.7)',
+                            }}
                         >
-                            Begin Your <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-rose-400">Healing</span> Today
-                        </motion.h1>
+                            {/* inner shimmer */}
+                            <div style={{
+                                position: 'absolute', top: 0, left: 0, right: 0, height: '40%',
+                                background: 'linear-gradient(180deg, rgba(255,255,255,0.30) 0%, transparent 100%)',
+                                borderRadius: 'inherit', pointerEvents: 'none',
+                            }} />
+                            <h1 className="text-5xl md:text-6xl font-bold leading-tight">
+                                <span style={{
+                                    background: 'linear-gradient(135deg, #1e293b 0%, #475569 50%, #1e293b 100%)',
+                                    WebkitBackgroundClip: 'text',
+                                    WebkitTextFillColor: 'transparent',
+                                    backgroundClip: 'text',
+                                }}>
+                                    Begin Your{' '}
+                                </span>
+                                <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-rose-400">Healing</span>
+                                <span style={{
+                                    background: 'linear-gradient(135deg, #1e293b 0%, #475569 50%, #1e293b 100%)',
+                                    WebkitBackgroundClip: 'text',
+                                    WebkitTextFillColor: 'transparent',
+                                    backgroundClip: 'text',
+                                }}>
+                                    {' '}Today
+                                </span>
+                            </h1>
+                        </motion.div>
+
                         <motion.p
                             initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}
                             className="mt-6 text-lg text-slate-600 max-w-xl mx-auto"

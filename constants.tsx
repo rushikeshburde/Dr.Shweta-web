@@ -15,7 +15,7 @@ export const STATS: Stat[] = [
   { label: 'Years Experience', value: 18, suffix: '+' },
   { label: 'Happy Patients', value: 1500, suffix: '+' },
   { label: 'Satisfaction', value: 100, suffix: '%' },
-  { label: 'Specialists', value: 20, suffix: '+' },
+
 ];
 
 export const SERVICES: Service[] = [
@@ -101,26 +101,42 @@ export const PROCESS_STEPS: ProcessStep[] = [
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: 1,
-    name: 'Shalini chandwani',
+    name: 'Saneeta Vhora',
     role: 'Patient',
-    content: 'Dr. Shweta’s homoeopathic treatment helped me overcome alopecia with remarkable hair regrowth and restored my confidence. Her compassionate, personalized, and holistic approach made me feel supported and truly made a positive difference in my life.',
+    content: 'Dr Shweta is my colleague, very very affectionate, hard working, intelligent and honest. You can rely on her 100% as a doctor, guide and friend. She is a wonderful human being. She is always ready to update her knowledge and learn new remedies, so that her every patient is healed. Homeopathy is such a wonderful blessing to the humanity and Im proud that Dr Shweta is doing  her best in homoeopathy.',
     rating: 5,
     image: 'https://picsum.photos/seed/sarah/100/100',
   },
   {
     id: 2,
-    name: 'Harshil',
+    name: 'Harshil Mehta',
     role: 'Patient',
-    content: 'From my very first call, I felt Dr. Shweta’s warmth and holistic healing approach, as she focuses on treating the root cause with patience and genuine care. Her medicines and guidance truly worked like magic for me, and I’ll always be grateful for her kindness and support.',
+    content: 'Hello everyone.. if you are reading this, believe me, that divine is giving you a signal and a chance to manifest the right healer for all your health problems and holistic wellness.. Dont miss the same.. Trust me, you will thank yourself later and wont regret.. In my first conversation with Dr. Shweta over a phone call only, I could sense the warmth and healing mindset she has for anyone who comes to her with a problem..  Unlike a typical medical practitioner who focuses on the problem to treat, she works with patients at a deeper level to find root cause of symptoms and treats them holistically.. She has amazing listening skills and patience which allows the patient to express their problems.. Apart from being a learned Homeopath, she has deep understanding of spirituality and energy..  Her medicine and consultations worked like magic for me.. I will forever be indebted to her for just being kind and  gentle healer for me.',
     rating: 5,
     image: 'https://picsum.photos/seed/michael/100/100',
   },
   {
     id: 3,
-    name: 'Joyce',
+    name: 'Nisha',
     role: 'Patient',
-    content: 'After completing the 21-day and 90-day programmes with Dr.Shweta, I experienced a positive transformation in my overall health and well-being.I am truly greatful for Dr.Shweta gidance and support throughout this journey.',
+    content: 'Dr. Shweta is the best .... I have met. She is kind, a very good listener, friendly and has the patience of the whole world for you. Dr. Shweta doesnt just work on symptoms but on the root cause. She makes you get to know the way your body and mind works, so that you can tackle your future problems also. I got not only a doctor but a very good friend who is always there for me.',
     rating: 4,
+    image: 'https://picsum.photos/seed/emily/100/100',
+  },
+  {
+    id: 4,
+    name: 'Anushree Kishore',
+    role: 'Patient',
+    content: 'I recently started therapy with Dr. Shweta Dubey, and even in this short time, the experience has been very positive and reassuring. Dr. Dubey creates an environment that feels safe, calm, and welcoming from the very first session.What I appreciate most about her approach is how attentively she listens. She takes the time to understand my thoughts and feelings without judgment, which makes it easier to open up and talk honestly about my experiences. Her thoughtful questions and gentle guidance have already helped me start reflecting on certain patterns in my thinking and behavior.I am grateful to have started this journey with Dr. Shweta Dubey and look forward to continuing therapy and learning more about myself through her guidance and support.',
+    rating: 5,
+    image: 'https://picsum.photos/seed/emily/100/100',
+  },
+  {
+    id: 5,
+    name: 'Aamira Ruman Pathan',
+    role: 'Patient',
+    content: 'I am deeply grateful to Dr. Shweta for the exceptional care I received for my hair loss and PCOD.Before beginning treatment, I was extremely anxious and concerned about my health.With the prescribed homeopathic medicines and personalized guidance, I gradually began to see noticeable improvement.My hair fall reduced significantly, and the overall quality of my hair improved.My PCOD symptoms became much more controlled and manageable over time.What truly stood out was the compassionate and positive counselling I received.The doctor listened attentively, addressed all my concerns, and explained every step clearly.I always felt supported, reassured, and hopeful throughout the process.The holistic approach enhanced not only my physical health but also my emotional well-being.I wholeheartedly recommend Dr. Shweta to anyone seeking sincere, dedicated, and effective treatment.',
+    rating: 5,
     image: 'https://picsum.photos/seed/emily/100/100',
   },
 ];
