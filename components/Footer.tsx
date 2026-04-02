@@ -1,5 +1,7 @@
-import React from 'react';
+import { Link } from 'react-router-dom';
 import { Facebook, Twitter, Instagram, Linkedin, MapPin, Phone, Mail, Clock } from 'lucide-react';
+
+const logo = '/logo dr.png';
 
 const Footer = () => {
   return (
@@ -8,19 +10,18 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
 
           {/* Brand */}
-          <div>
-
-            <div className="bg-white p-0.5 rounded-lg mb-6 inline-block">
+          <div className="text-center md:text-left">
+            <Link to="/" className="inline-block mb-6 mx-auto md:mx-0">
               <img
-                src="/logo dr.png"
+                src={logo}
                 alt="Dr. Shweta Logo"
-                className="h-24 w-auto object-contain"
+                className="h-20 w-auto object-contain brightness-0 invert"
               />
-            </div>
+            </Link>
             <p className="mb-6 text-slate-400">
               Providing world-class healthcare with a focus on patient comfort and advanced medical treatments.
             </p>
-            <div className="flex space-x-4">
+            <div className="flex justify-center md:justify-start space-x-4">
               <SocialLink icon={<Facebook size={20} />} />
               <SocialLink icon={<Twitter size={20} />} />
               <SocialLink icon={<Instagram size={20} />} />
@@ -29,7 +30,7 @@ const Footer = () => {
           </div>
 
           {/* Quick Links */}
-          <div>
+          <div className="text-center md:text-left">
             <h4 className="text-white font-bold mb-6">Quick Links</h4>
             <ul className="space-y-3">
               <li><a href="#" className="hover:text-primary-400 transition-colors">About Us</a></li>
@@ -41,40 +42,37 @@ const Footer = () => {
           </div>
 
           {/* Contact */}
-          <div>
+          <div className="text-center md:text-left">
             <h4 className="text-white font-bold mb-6">Contact Us</h4>
             <ul className="space-y-4">
-              <li className="flex items-start gap-3">
+              <li className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
                 <MapPin className="text-primary-500 flex-shrink-0" size={20} />
                 <span>123 Medical Center Dr,<br /> Beverly Hills, CA 90210</span>
               </li>
-              <li className="flex items-center gap-3">
+              <li className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
                 <Phone className="text-primary-500 flex-shrink-0" size={20} />
-                <span>+1 (555) 123-4567</span>
+                <span>+91 98765 43210</span>
               </li>
-              <li className="flex items-center gap-3">
+              <li className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
                 <Mail className="text-primary-500 flex-shrink-0" size={20} />
-                <span>connect@drshwetaempowers.com</span>
+                <span className="break-all md:break-normal">connect@drshwetaempowers.com</span>
               </li>
             </ul>
           </div>
 
           {/* Hours */}
-          <div>
+          <div className="text-center md:text-left">
             <h4 className="text-white font-bold mb-6">Working Hours</h4>
             <ul className="space-y-3">
               <li className="flex justify-between">
                 <span>Mon - Fri</span>
-                <span className="text-white">8:00 AM - 8:00 PM</span>
+                <span className="text-white">12:00 PM - 2:00 PM</span>
               </li>
               <li className="flex justify-between">
-                <span>Saturday</span>
-                <span className="text-white">9:00 AM - 6:00 PM</span>
+                <span>Sat - Sun</span>
+                <span className="text-white">12:00 PM - 5:00 PM</span>
               </li>
-              <li className="flex justify-between">
-                <span>Sunday</span>
-                <span className="text-primary-500">Emergency Only</span>
-              </li>
+
             </ul>
           </div>
         </div>

@@ -85,24 +85,26 @@ const Process = () => {
           </motion.div>
         ))}
         <div className="container mx-auto px-4 relative z-10 text-center">
-          <motion.p
-            initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
-            className="text-slate-900 font-semibold tracking-widest uppercase mb-3"
-          >
-            How It Works
-          </motion.p>
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
-            className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight"
-          >
-            Your Journey to Complete Recovery
-          </motion.h1>
-          <motion.p
-            initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}
-            className="mt-6 text-lg text-slate-600 max-w-xl mx-auto"
-          >
-            A thoughtful, step-by-step healing process designed to identify root causes and restore your body's natural balance.
-          </motion.p>
+          <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-2xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none">
+            <motion.p
+              initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
+              className="text-slate-900 font-semibold tracking-widest uppercase mb-3"
+            >
+              How It Works
+            </motion.p>
+            <motion.h1
+              initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
+              className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight"
+            >
+              Your Journey to Complete Recovery
+            </motion.h1>
+            <motion.p
+              initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}
+              className="mt-6 text-lg text-slate-600 max-w-xl mx-auto"
+            >
+              A thoughtful, step-by-step healing process designed to identify root causes and restore your body's natural balance.
+            </motion.p>
+          </div>
         </div>
       </div>
 
@@ -123,7 +125,7 @@ const Process = () => {
             <h3 className="text-4xl font-bold text-slate-900">Your Recovery at a Glance</h3>
           </div>
           <div className="relative">
-            <div className="flex flex-wrap justify-center gap-8 relative z-10 w-full">
+            <div className="grid grid-cols-2 lg:grid-cols-4 justify-center gap-4 md:gap-8 relative z-10 w-full max-w-2xl lg:max-w-6xl mx-auto px-2">
               {PROCESS_STEPS.map((step, index) => (
                 <StyledWrapper key={index}>
                   <div className="card">
@@ -152,8 +154,10 @@ const Process = () => {
         <div className="absolute inset-0 bg-slate-50/92" />
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
-            <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">Deep Dive</h2>
-            <h3 className="text-4xl font-bold text-slate-900">Our 6-Step Healing Pathway</h3>
+            <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none">
+              <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">Deep Dive</h2>
+              <h3 className="text-4xl font-bold text-slate-900">Our 6-Step Healing Pathway</h3>
+            </div>
           </div>
           <motion.div
             variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}
@@ -189,7 +193,7 @@ const Process = () => {
             >
               <div className="rounded-3xl overflow-hidden shadow-2xl">
                 <img
-                  src="/shweta.jpg"
+                  src="/shweta.png"
                   alt="Dr. Shweta Dubey"
                   className="w-full h-96 object-cover"
                 />
@@ -233,29 +237,6 @@ const Process = () => {
         </div>
       </div>
 
-      {/* ── FLOWER CTA BANNER ────────────────────────────────── */}
-      <div className="py-20 bg-gradient-to-r from-primary-600 to-rose-500 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10 text-7xl flex gap-10 items-center justify-center flex-wrap pointer-events-none select-none">
-          {['🌸', '🌺', '🌼', '🌹', '🌻'].map((f, i) => <span key={i}>{f}</span>)}
-        </div>
-        <div className="container mx-auto px-4 text-center text-white relative z-10">
-          <motion.h3
-            initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
-            className="text-4xl font-bold mb-4"
-          >
-            Healing Is a Journey — Let's Walk It Together
-          </motion.h3>
-          <p className="text-white/80 text-lg mb-8 max-w-lg mx-auto">
-            Book your first consultation today and experience the difference of truly personalised, root-cause healing.
-          </p>
-          <Link
-            to="/appointment"
-            className="inline-block bg-white text-primary-600 font-bold py-4 px-10 rounded-full shadow-lg text-lg hover:bg-primary-50 transition-colors"
-          >
-            Book Appointment
-          </Link>
-        </div>
-      </div>
     </section>
   );
 };
@@ -275,6 +256,31 @@ const StyledWrapper = styled.div`
     border: 2px solid #ffffff;
     position: relative;
     overflow: hidden;
+  }
+
+  @media (max-width: 768px) {
+    .card {
+      width: 100%;
+      height: 240px;
+      min-width: unset;
+    }
+    .img svg {
+      width: 40px;
+      height: 40px;
+    }
+    .textBox {
+      gap: 8px;
+    }
+    .textBox > .head {
+      font-size: 14px;
+    }
+    .textBox > .desc {
+      font-size: 11px;
+      line-height: 1.2;
+    }
+    .textBox > span {
+      font-size: 9px;
+    }
   }
   .img {
     height: 30%;

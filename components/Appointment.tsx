@@ -91,7 +91,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
             {/* ── HERO ─────────────────────────────────────────────── */}
             {showHeroBanner && (
                 <div
-                    className="relative py-28 bg-cover bg-center"
+                    className="relative py-16 md:py-28 bg-cover bg-center"
                     style={{
                         backgroundImage:
                             "url('https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=1600&q=80')",
@@ -150,13 +150,13 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                             {[
                                 {
                                     icon: <Phone className="w-7 h-7" />,
-                                    title: 'Call or WhatsApp',
+                                    title: 'Call Us',
                                     lines: ['+91 98765 43210', 'Available Mon–Sat, 10am–7pm'],
                                 },
                                 {
                                     icon: <Mail className="w-7 h-7" />,
                                     title: 'Email Us',
-                                    lines: ['drshweta@mindbodyhealing.in', 'We reply within 24 hours'],
+                                    lines: ['connect@drshwetaempowers.com', 'We reply within 24 hours'],
                                 },
                                 {
                                     icon: <MapPin className="w-7 h-7" />,
@@ -185,7 +185,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
 
             {/* ── APPOINTMENT FORM ─────────────────────────────────── */}
             <div
-                className="py-24 relative bg-cover bg-center"
+                className="py-16 md:py-24 relative bg-cover bg-center"
                 style={{ backgroundImage: 'url("/formb.jpg")' }}
             >
                 <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl -mr-20 -mt-20" />
@@ -218,7 +218,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                                 ))}
                             </div>
                             {/* Programmes */}
-                            <div className="bg-slate-50 rounded-2xl p-6 border border-slate-200">
+                            <div className="bg-slate-50 rounded-2xl p-4 md:p-6 border border-slate-200">
                                 <h4 className="font-bold text-lg mb-4 text-slate-900">Featured Programmes</h4>
                                 {[
                                     { name: '21-Day Reset Programme', desc: 'Jumpstart your healing with intensive, personalised care.' },
@@ -227,7 +227,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                                 ].map((prog, i) => (
                                     <div key={i} className="flex items-start gap-3 mb-3">
                                         <ArrowRight className="w-4 h-4 mt-1 text-primary-500 flex-shrink-0" />
-                                        <div>
+                                        <div className="flex-1">
                                             <p className="font-semibold text-sm text-slate-900">{prog.name}</p>
                                             <p className="text-slate-500 text-xs">{prog.desc}</p>
                                         </div>
@@ -240,7 +240,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                         <motion.div
                             initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="bg-white rounded-3xl p-8 shadow-2xl"
+                            className="bg-white rounded-3xl p-5 md:p-8 shadow-2xl mx-auto lg:mx-0 w-full max-w-2xl lg:max-w-none"
                         >
                             {submitted ? (
                                 /* ── SUCCESS STATE ── */
@@ -301,7 +301,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                                         />
                                         <InputGroup
                                             icon={<Phone size={18} />}
-                                            placeholder="Phone / WhatsApp *"
+                                            placeholder="Phone Number *"
                                             name="phone"
                                             value={formState.phone}
                                             onChange={handleChange}
@@ -368,7 +368,7 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                                     </div>
 
                                     <Button className="w-full justify-center text-lg shadow-xl shadow-primary-500/20">
-                                        📅 Book My Slot on Calendly
+                                        Book My Slot
                                     </Button>
 
                                     <p className="text-xs text-slate-400 text-center">
@@ -381,37 +381,6 @@ const Appointment = ({ showHeroBanner = true, showContactCards = true }: { showH
                 </div>
             </div>
 
-            {/* ── FINAL FLOWER BANNER ──────────────────────────────── */}
-            <div className="py-16 bg-gradient-to-r from-primary-600 to-rose-500 relative overflow-hidden">
-                <div className="absolute inset-0 opacity-10 text-7xl flex gap-10 items-center justify-center flex-wrap pointer-events-none select-none">
-                    {['🌸', '🌺', '🌼', '🌹', '🌻'].map((f, i) => <span key={i}>{f}</span>)}
-                </div>
-                <div className="container mx-auto px-4 text-center text-white relative z-10">
-                    <motion.h3
-                        initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
-                        className="text-3xl font-bold mb-3"
-                    >
-                        Your Health Transformation Starts Here
-                    </motion.h3>
-                    <p className="text-white/80 mb-6">Take the first step. Reach out today.</p>
-                    <div className="flex flex-wrap justify-center gap-4">
-                        <motion.a
-                            whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }}
-                            href="tel:+919876543210"
-                            className="inline-block bg-white text-primary-600 font-bold py-3 px-8 rounded-full shadow-lg text-base hover:bg-primary-50 transition-colors"
-                        >
-                            📞 Call Now
-                        </motion.a>
-                        <motion.a
-                            whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }}
-                            href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
-                            className="inline-block bg-green-500 text-white font-bold py-3 px-8 rounded-full shadow-lg text-base hover:bg-green-400 transition-colors"
-                        >
-                            💬 WhatsApp
-                        </motion.a>
-                    </div>
-                </div>
-            </div>
         </section>
     );
 };

@@ -60,32 +60,34 @@ const Testimonials = ({ showMoreStories = true }: { showMoreStories?: boolean })
                     </motion.div>
                 ))}
                 <div className="container mx-auto px-4 relative z-10 text-center">
-                    <motion.p
-                        initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
-                        className="text-slate-900 font-semibold tracking-widest uppercase mb-3"
-                    >
-                        Patient Reviews
-                    </motion.p>
-                    <motion.h1
-                        initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
-                        className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight"
-                    >
-                        Stories of <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-rose-400">Transformation</span>
-                    </motion.h1>
-                    <motion.p
-                        initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}
-                        className="mt-6 text-lg text-slate-600 max-w-xl mx-auto"
-                    >
-                        Real results from real patients who rediscovered health, balance, and joy through Dr. Shweta's holistic care.
-                    </motion.p>
+                    <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-2xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none">
+                        <motion.p
+                            initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
+                            className="text-slate-900 font-semibold tracking-widest uppercase mb-3 text-sm sm:text-base text-center"
+                        >
+                            Patient Reviews
+                        </motion.p>
+                        <motion.h1
+                            initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
+                            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 leading-tight"
+                        >
+                            Stories of <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-rose-400">Transformation</span>
+                        </motion.h1>
+                        <motion.p
+                            initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}
+                            className="mt-6 text-lg text-slate-600 max-w-xl mx-auto"
+                        >
+                            Real results from real patients who rediscovered health, balance, and joy through Dr. Shweta's holistic care.
+                        </motion.p>
+                    </div>
                 </div>
             </div>
 
             {/* ── STATS BAR ────────────────────────────────────────── */}
             <div className="py-10 bg-gradient-to-r from-primary-600 to-rose-500">
                 <motion.div
-                    variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}
-                    className="container mx-auto px-4 grid grid-cols-3 gap-8 text-center text-white"
+                    variants={stagger} initial="show" animate="show"
+                    className="container mx-auto px-4 grid grid-cols-1 sm:grid-cols-3 gap-8 text-center text-white"
                 >
                     {[
                         { icon: <Users className="w-6 h-6" />, value: '1500+', label: 'Happy Patients' },
@@ -162,8 +164,10 @@ const Testimonials = ({ showMoreStories = true }: { showMoreStories?: boolean })
                     <div className="absolute inset-0 bg-white/90" />
                     <div className="container mx-auto px-4 relative z-10">
                         <div className="text-center mb-16">
-                            <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">More Stories</h2>
-                            <h3 className="text-4xl font-bold text-slate-900">More Lives Changed</h3>
+                            <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none">
+                                <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">More Stories</h2>
+                                <h3 className="text-4xl font-bold text-slate-900">More Lives Changed</h3>
+                            </div>
                         </div>
                         <motion.div
                             variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}

@@ -13,7 +13,7 @@ const Hero = () => {
     const opacity = useTransform(scrollY, [0, 400], [1, 0]);
 
     return (
-        <section id="hero" className="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <section id="hero" className="relative min-h-[90vh] md:min-h-screen flex items-center pt-24 md:pt-20 overflow-hidden">
             {/* Background Parallax */}
             <motion.div
                 style={{ y }}
@@ -30,7 +30,6 @@ const Hero = () => {
             <div className="container mx-auto px-4 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
                 {/* Text Content */}
                 <motion.div
-                    style={{ opacity }}
                     initial={{ opacity: 0, x: -50 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.8 }}
@@ -38,11 +37,11 @@ const Hero = () => {
                     <div className="inline-block px-4 py-2 bg-primary-100 text-primary-600 rounded-full text-sm font-semibold mb-6">
 
                     </div>
-                    <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-slate-900 mb-6">
-                        Homeopath <br />
+                    <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-slate-900 mb-6">
+                        Homeopath <br className="hidden sm:block" />
                         <span style={{ color: '#fb7185' }}>
                             Mind
-                        </span> -Body Healing specialist
+                        </span>-Body Healing specialist
                     </h1>
                     <p className="text-lg md:text-xl text-slate-600 mb-8 max-w-xl">
                         Experience gentle and effective homeopathic care designed to heal your body and mind naturally.
@@ -57,7 +56,6 @@ const Hero = () => {
                         <Link to="/appointment">
                             <BookAppointmentButton>Book Appointment</BookAppointmentButton>
                         </Link>
-                        <Button variant="secondary" size="lg" icon={<MessageCircle size={20} />}>WhatsApp Now</Button>
                     </div>
 
                     {/* Stats */}
@@ -113,18 +111,7 @@ const Hero = () => {
                 </motion.div>
             </div>
 
-            {/* Scroll Down Indicator */}
-            <motion.div
-                animate={{ y: [0, 10, 0] }}
-                transition={{ duration: 2, repeat: Infinity }}
-                className="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center cursor-pointer"
-                onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
-            >
-                <span className="text-xs font-medium text-slate-500 mb-2 tracking-widest uppercase">Scroll Down</span>
-                <div className="w-6 h-10 border-2 border-slate-400 rounded-full flex justify-center p-1">
-                    <div className="w-1.5 h-1.5 bg-primary-500 rounded-full animate-bounce" />
-                </div>
-            </motion.div>
+
         </section>
     );
 };

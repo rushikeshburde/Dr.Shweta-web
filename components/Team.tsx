@@ -34,18 +34,12 @@ const Team = () => {
                   />
 
                   {/* Overlay with Social Icons */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary-900/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                    <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                  <div className="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent md:bg-primary-900/90 md:to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                    <div className="transform translate-y-0 md:translate-y-4 md:group-hover:translate-y-0 transition-transform duration-300">
                       <div className="flex gap-4 justify-center mb-2">
-                        <a href="#" className="p-2 bg-white/20 backdrop-blur-sm rounded-full text-white hover:bg-white hover:text-primary-600 transition-colors">
-                          <Twitter size={18} />
-                        </a>
-                        <a href="#" className="p-2 bg-white/20 backdrop-blur-sm rounded-full text-white hover:bg-white hover:text-primary-600 transition-colors">
-                          <Linkedin size={18} />
-                        </a>
-                        <a href="#" className="p-2 bg-white/20 backdrop-blur-sm rounded-full text-white hover:bg-white hover:text-primary-600 transition-colors">
-                          <Facebook size={18} />
-                        </a>
+                        <SocialLink href="#" icon={<Twitter size={18} />} />
+                        <SocialLink href="#" icon={<Linkedin size={18} />} />
+                        <SocialLink href="#" icon={<Facebook size={18} />} />
                       </div>
                     </div>
                   </div>
