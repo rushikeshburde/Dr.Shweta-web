@@ -8,6 +8,7 @@ import Testimonials from './Testimonials';
 import Appointment from './Appointment';
 import FAQ from './FAQ';
 import WhyChooseUs from './WhyChooseUs';
+import RealProblem from './RealProblem';
 import ProblemSection from './ProblemSection';
 import Team from './Team';
 
@@ -23,9 +24,10 @@ export const HomePage = () => {
     return (
         <>
             <Hero />
-            <ProblemSection />
             <About showHeroBanner={false} />
+            <ProblemSection />
             <Services />
+            <RealProblem />
             <Team />
             <WhyChooseUs />
             <Process />
