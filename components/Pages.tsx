@@ -10,6 +10,10 @@ import FAQ from './FAQ';
 import WhyChooseUs from './WhyChooseUs';
 import ProblemSection from './ProblemSection';
 import Team from './Team';
+import TheRealProblem from './TheRealProblem';
+import WhatMakesThisDifferent from './WhatMakesThisDifferent';
+import TheMethod from './TheMethod';
+import ChooseYourJourney from './ChooseYourJourney';
 
 // Scroll to top on route change
 const useScrollToTop = () => {
@@ -26,8 +30,11 @@ export const HomePage = () => {
             <ProblemSection />
             <About showHeroBanner={false} />
             <Services />
+            <TheRealProblem />
+            <WhatMakesThisDifferent />
             <Team />
             <WhyChooseUs />
+            <TheMethod />
             <Process />
             <Testimonials showMoreStories={false} />
 
@@ -53,6 +60,8 @@ export const ServicesPage = () => {
     return (
         <div className="pt-20">
             <Services />
+            <TheRealProblem />
+            <WhatMakesThisDifferent />
             <Process />
         </div>
     );
@@ -62,7 +71,9 @@ export const ProcessPage = () => {
     useScrollToTop();
     return (
         <div className="pt-20">
+            <TheMethod />
             <Process />
+            <ChooseYourJourney />
             <Appointment />
         </div>
     );

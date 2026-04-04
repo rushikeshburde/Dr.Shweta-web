@@ -106,43 +106,7 @@ const Services = () => {
                 </div>
             </div>
 
-            {/* ── WHY OUR APPROACH ─────────────────────────────────── */}
-            <div
-                className="py-24 relative bg-cover bg-center"
-                style={{
-                    backgroundImage:
-                        "url('https://images.unsplash.com/photo-1490750967868-88df5691cc1c?auto=format&fit=crop&w=1600&q=80')",
-                }}
-            >
-                <div className="absolute inset-0 bg-slate-50/90" />
-                <div className="container mx-auto px-4 relative z-10">
-                    <div className="text-center mb-16">
-                        <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none">
-                            <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">Why Our Approach</h2>
-                            <h3 className="text-4xl font-bold text-slate-900">The Benefits of Holistic Homeopathy</h3>
-                        </div>
-                    </div>
-                    <motion.div
-                        variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}
-                        className="grid md:grid-cols-2 gap-8"
-                    >
-                        {benefits.map((b, i) => (
-                            <motion.div
-                                key={i} variants={fadeUp}
-                                className="flex gap-5 items-start bg-white p-7 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow"
-                            >
-                                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-gradient-to-br from-primary-400 to-rose-400 flex items-center justify-center text-white font-bold text-lg">
-                                    {i + 1}
-                                </div>
-                                <div>
-                                    <h4 className="text-lg font-bold text-slate-900 mb-2">{b.title}</h4>
-                                    <p className="text-slate-500 leading-relaxed">{b.desc}</p>
-                                </div>
-                            </motion.div>
-                        ))}
-                    </motion.div>
-                </div>
-            </div>
+            
 
             {/* ── BANNER ───────────────────────────────────────────── */}
             <div className="py-20 bg-gradient-to-r from-primary-600 to-rose-500 relative overflow-hidden">
