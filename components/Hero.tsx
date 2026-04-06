@@ -1,19 +1,20 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight, MessageCircle, ShieldCheck } from 'lucide-react';
+import { useBooking } from './BookingContext';
 import Button from './ui/Button';
 import BookAppointmentButton from './ui/BookAppointmentButton';
 import Counter from './ui/Counter';
 import { STATS } from '../constants';
 
 const Hero = () => {
+    const { openBooking } = useBooking();
     const { scrollY } = useScroll();
     const y = useTransform(scrollY, [0, 500], [0, 200]);
     const opacity = useTransform(scrollY, [0, 400], [1, 0]);
 
     return (
-        <section id="hero" className="relative min-h-[90vh] md:min-h-screen flex items-center pt-24 md:pt-20 overflow-hidden">
+        <section id="hero" className="relative min-h-[90vh] md:min-h-screen flex items-center pt-12 md:pt-10 overflow-hidden">
             {/* Background Parallax */}
             <motion.div
                 style={{ y }}
@@ -27,7 +28,7 @@ const Hero = () => {
                 />
             </motion.div>
 
-            <div className="container mx-auto px-4 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+            <div className="container mx-auto px-4 relative z-10 grid lg:grid-cols-2 gap-6 items-center">
                 {/* Text Content */}
                 <motion.div
                     initial={{ opacity: 0, x: -50 }}
@@ -83,9 +84,9 @@ const Hero = () => {
  </div> */}
 
                     <div className="flex flex-col sm:flex-row gap-4 mb-12">
-                        <Link to="/appointment">
-                            <BookAppointmentButton>Book Appointment</BookAppointmentButton>
-                        </Link>
+                        <BookAppointmentButton onClick={() => openBooking('General Appointment', 'Consultation')}>
+                            Book Appointment
+                        </BookAppointmentButton>
                     </div>
 
                     {/* Stats */}

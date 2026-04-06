@@ -8,13 +8,14 @@ import Testimonials from './Testimonials';
 import Appointment from './Appointment';
 import FAQ from './FAQ';
 import WhyChooseUs from './WhyChooseUs';
-import RealProblem from './RealProblem';
 import ProblemSection from './ProblemSection';
 import Team from './Team';
 import TheRealProblem from './TheRealProblem';
 import WhatMakesThisDifferent from './WhatMakesThisDifferent';
 import TheMethod from './TheMethod';
 import ChooseYourJourney from './ChooseYourJourney';
+import StatsHighlight from './StatsHighlight';
+import DiscoveryCTA from './DiscoveryCTA';
 
 // Scroll to top on route change
 const useScrollToTop = () => {
@@ -31,17 +32,12 @@ export const HomePage = () => {
             <About showHeroBanner={false} />
             <ProblemSection />
             <Services />
-<<<<<<< HEAD
-            <RealProblem />
-=======
             <TheRealProblem />
             <WhatMakesThisDifferent />
->>>>>>> f8fc39f41d801c36f38137f7b254295b43e7f9c3
             <Team />
-            <WhyChooseUs />
             <TheMethod />
-            <Process />
-            <Testimonials showMoreStories={false} />
+            <DiscoveryCTA />
+            <Testimonials showMoreStories={false} showStats={false} showHero={false} showHeartCTA={false} />
 
             <Appointment showHeroBanner={false} showContactCards={false} />
             <FAQ />
@@ -52,10 +48,11 @@ export const HomePage = () => {
 export const AboutPage = () => {
     useScrollToTop();
     return (
-        <div className="pt-20">
+        <div className="pt-10">
             <About />
             <Team />
             <WhyChooseUs />
+            <DiscoveryCTA />
         </div>
     );
 };
@@ -63,11 +60,9 @@ export const AboutPage = () => {
 export const ServicesPage = () => {
     useScrollToTop();
     return (
-        <div className="pt-20">
+        <div className="pt-10">
             <Services />
             <TheRealProblem />
-            <WhatMakesThisDifferent />
-            <Process />
         </div>
     );
 };
@@ -75,11 +70,10 @@ export const ServicesPage = () => {
 export const ProcessPage = () => {
     useScrollToTop();
     return (
-        <div className="pt-20">
+        <div className="pt-10">
             <TheMethod />
+            <WhatMakesThisDifferent />
             <Process />
-            <ChooseYourJourney />
-            <Appointment />
         </div>
     );
 };
@@ -87,7 +81,7 @@ export const ProcessPage = () => {
 export const TestimonialsPage = () => {
     useScrollToTop();
     return (
-        <div className="pt-20">
+        <div className="pt-10">
             <Testimonials />
 
         </div>
@@ -97,9 +91,20 @@ export const TestimonialsPage = () => {
 export const ContactPage = () => {
     useScrollToTop();
     return (
-        <div className="pt-20">
+        <div className="pt-10">
             <Appointment />
             <FAQ />
+        </div>
+    );
+};
+
+export const AppointmentPage = () => {
+    useScrollToTop();
+    return (
+        <div className="pt-10">
+            <DiscoveryCTA />
+            <ChooseYourJourney />
+            <Appointment />
         </div>
     );
 };

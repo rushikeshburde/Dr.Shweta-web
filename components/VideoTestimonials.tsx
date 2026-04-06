@@ -5,9 +5,9 @@ import { VIDEO_TESTIMONIALS } from '../constants';
 
 const VideoTestimonials = () => {
     return (
-        <div className="pb-20 relative z-10">
+        <div className="pb-10 relative z-10">
             <div className="container mx-auto px-4">
-                <div className="text-center mb-16">
+                <div className="text-center mb-8">
                     <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">Real Stories</h2>
                     <h3 className="text-4xl font-bold text-white ">Patient Video Testimonials</h3>
                 </div>

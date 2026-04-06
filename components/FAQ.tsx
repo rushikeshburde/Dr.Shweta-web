@@ -11,7 +11,7 @@ const FAQ = () => {
  };
 
  return (
- <section className="py-20 bg-white ">
+ <section className="py-10 bg-white ">
  <div className="container mx-auto px-4 max-w-3xl">
  <div className="text-center mb-12">
  <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">FAQ</h2>

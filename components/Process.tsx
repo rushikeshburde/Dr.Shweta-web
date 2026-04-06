@@ -1,9 +1,8 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import styled from 'styled-components';
-import { PROCESS_STEPS } from '../constants';
 import { CheckCircle, ArrowRight, Calendar, Microscope, Activity, Heart, Leaf, Brain } from 'lucide-react';
+import { useBooking } from './BookingContext';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 40 },
@@ -15,58 +14,15 @@ const stagger = {
   show: { transition: { staggerChildren: 0.15 } },
 };
 
-const detailedSteps = [
-  {
-    icon: <Calendar className="w-8 h-8" />,
-    step: '01',
-    title: 'Initial Consultation',
-    desc: 'Your journey begins with a detailed 60-minute consultation. Dr. Shweta listens deeply to your health history, emotional landscape, lifestyle patterns, and current symptoms to form a complete picture.',
-    color: 'from-primary-400 to-blue-400',
-  },
-  {
-    icon: <Microscope className="w-8 h-8" />,
-    step: '02',
-    title: 'Root Cause Analysis',
-    desc: 'Using a combination of homeopathic case analysis, emotional conflict identification, and psychosomatic assessment, we uncover the underlying drivers — not just surface symptoms.',
-    color: 'from-rose-400 to-pink-400',
-  },
-  {
-    icon: <Activity className="w-8 h-8" />,
-    step: '03',
-    title: 'Personalised Treatment Plan',
-    desc: 'A fully customised healing plan including homeopathic remedies, mind-conditioning exercises, dietary guidance, and lifestyle recommendations tailored uniquely to your constitution.',
-    color: 'from-amber-400 to-orange-400',
-  },
-  {
-    icon: <Brain className="w-8 h-8" />,
-    step: '04',
-    title: 'Mind-Body Integration',
-    desc: 'Cognitive restructuring and NLP-based techniques are woven into your plan to repair negative thought loops, reduce stress, and rewire your brain toward healing.',
-    color: 'from-violet-400 to-purple-400',
-  },
-  {
-    icon: <Leaf className="w-8 h-8" />,
-    step: '05',
-    title: 'Holistic Follow-Up',
-    desc: 'Regular follow-up sessions (in-person or online) track your progress, fine-tune remedies, and ensure your healing trajectory stays on course.',
-    color: 'from-emerald-400 to-teal-400',
-  },
-  {
-    icon: <Heart className="w-8 h-8" />,
-    step: '06',
-    title: 'Sustained Wellness',
-    desc: 'Once your condition resolves, we transition to a preventive wellness plan — including epigenetic lifestyle guidance — to maintain vibrant long-term health.',
-    color: 'from-primary-500 to-rose-400',
-  },
-];
 
 const Process = () => {
+  const { openBooking } = useBooking();
   return (
     <section id="process" className="relative overflow-hidden bg-white">
 
       {/* ── HERO ─────────────────────────────────────────────── */}
       <div
-        className="relative py-28 bg-cover bg-center"
+        className="relative py-16 bg-cover bg-center"
         style={{
           backgroundImage:
             "url('https://images.unsplash.com/photo-1518895312237-a9e23508077d?auto=format&fit=crop&w=1600&q=80')",
@@ -89,60 +45,21 @@ const Process = () => {
 
       
 
-      {/* ── DETAILED STEPS ───────────────────────────────────── */}
-      <div
-        className="py-24 relative bg-cover bg-center"
-        style={{
-          backgroundImage:
-            "url('https://images.unsplash.com/photo-1490750967868-88df5691cc1c?auto=format&fit=crop&w=1600&q=80')",
-        }}
-      >
-        <div className="absolute inset-0 bg-slate-50/92" />
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="text-center mb-16">
-            <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none">
-              <h2 className="text-slate-900 font-semibold tracking-wide uppercase mb-3">Deep Dive</h2>
-              <h3 className="text-4xl font-bold text-slate-900">Our 6-Step Healing Pathway</h3>
-            </div>
-          </div>
-          <motion.div
-            variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}
-            className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
-          >
-            {detailedSteps.map((s, i) => (
-              <motion.div
-                key={i} variants={fadeUp}
-                whileHover={{ y: -6 }}
-                className="bg-white rounded-3xl p-8 shadow-md border border-slate-100 hover:shadow-xl transition-all duration-300 relative overflow-hidden"
-              >
-                <div className={`absolute top-0 right-0 w-28 h-28 rounded-full bg-gradient-to-br ${s.color} opacity-10 -mr-10 -mt-10`} />
-                <div className="w-14 h-14 rounded-2xl flex items-center justify-center mb-5" style={{ backgroundColor: '#fb7185', color: '#ffffff' }}>
-                  {s.icon}
-                </div>
-                <span className="text-xs font-black tracking-widest" style={{ color: '#d99e93' }}>
-                  STEP {s.step}
-                </span>
-                <h4 className="text-xl font-bold text-slate-900 mt-1 mb-3">{s.title}</h4>
-                <p className="text-slate-500 leading-relaxed text-sm">{s.desc}</p>
-              </motion.div>
-            ))}
-          </motion.div>
-        </div>
-      </div>
 
       {/* ── WHAT TO EXPECT ───────────────────────────────────── */}
-      <div className="py-24 bg-white">
+      <div className="py-12 bg-white">
         <div className="container mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
+          <div className="grid lg:grid-cols-2 gap-8 items-center">
             <motion.div
               initial={{ opacity: 0, x: -40 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}
             >
-              <div className="rounded-3xl overflow-hidden shadow-2xl">
+              <div className="rounded-3xl overflow-hidden shadow-2xl relative group">
                 <img
                   src="/shweta.png"
                   alt="Dr. Shweta Dubey"
-                  className="w-full h-96 object-cover"
+                  className="w-full h-[500px] object-cover transition-transform duration-700 group-hover:scale-105"
                 />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
             </motion.div>
             <motion.div
@@ -172,12 +89,12 @@ const Process = () => {
                   </motion.div>
                 ))}
               </div>
-              <Link
-                to="/appointment"
+              <button
+                onClick={() => openBooking('Healing Journey', 'Consultation')}
                 className="inline-flex items-center gap-2 mt-10 bg-gradient-to-r from-primary-500 to-rose-400 text-white font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl transition-shadow"
               >
                 Start My Journey <ArrowRight size={18} />
-              </Link>
+              </button>
             </motion.div>
           </div>
         </div>

@@ -10,6 +10,7 @@ export interface Service {
   title: string;
   description: string;
   icon: ReactNode;
+  image?: string;
 }
 
 export interface Testimonial {
@@ -45,12 +46,14 @@ export interface ProcessStep {
   title: string;
   description: string;
   icon: ReactNode;
+  image?: string;
 }
 
 export interface WhyChooseItem {
   title: string;
   description: string;
   icon: ReactNode;
+  image?: string;
 }
 
 export interface Doctor {

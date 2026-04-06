@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Stethoscope, Target, Heart } from 'lucide-react';
+import { useBooking } from './BookingContext';
 
 const fadeUp = {
     hidden: { opacity: 0, y: 40 },
@@ -40,6 +41,7 @@ const methodSteps = [
 ];
 
 const WhatMakesThisDifferent = () => {
+    const { openBooking } = useBooking();
     return (
         <section id="what-makes-different" className="relative overflow-hidden bg-white">
             <div className="absolute inset-0 overflow-hidden">
@@ -82,14 +84,14 @@ const WhatMakesThisDifferent = () => {
                 ))}
             </div>
 
-            <div className="relative z-10 py-24 md:py-32">
+            <div className="relative z-10 py-12 md:py-16">
                 <div className="container mx-auto px-4">
                     <motion.div
                         variants={fadeUp}
                         initial="hidden"
                         whileInView="show"
                         viewport={{ once: true, margin: '-100px' }}
-                        className="max-w-4xl mx-auto text-center mb-16"
+                        className="max-w-4xl mx-auto text-center mb-8"
                     >
                         <motion.h2
                             className="text-sm md:text-base font-semibold text-primary-600 uppercase tracking-widest mb-4"
@@ -122,7 +124,7 @@ const WhatMakesThisDifferent = () => {
                         initial="hidden"
                         whileInView="show"
                         viewport={{ once: true, margin: '-100px' }}
-                        className="max-w-3xl mx-auto text-center mb-20"
+                        className="max-w-3xl mx-auto text-center mb-10"
                     >
                         <h3 className="text-2xl md:text-3xl lg:text-4xl font-bold text-slate-800 mb-8 leading-relaxed">
                             <span className="block text-slate-900 mb-2">Not Just a Doctor. Not Just a Coach.</span>
@@ -141,7 +143,7 @@ const WhatMakesThisDifferent = () => {
                         initial="hidden"
                         whileInView="show"
                         viewport={{ once: true, margin: '-100px' }}
-                        className="max-w-3xl mx-auto text-center mb-24 bg-gradient-to-r from-primary-50 to-rose-50 p-8 md:p-12 rounded-3xl border border-primary-100"
+                        className="max-w-3xl mx-auto text-center mb-12 bg-gradient-to-r from-primary-50 to-rose-50 p-8 md:p-12 rounded-3xl border border-primary-100"
                     >
                         <h3 className="text-3xl md:text-4xl font-bold text-slate-900">
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-rose-500">
@@ -248,19 +250,19 @@ const WhatMakesThisDifferent = () => {
                         initial="hidden"
                         whileInView="show"
                         viewport={{ once: true, margin: '-100px' }}
-                        className="text-center mt-24"
+                        className="text-center mt-12"
                     >
                         <p className="text-xl text-slate-700 mb-8 max-w-2xl mx-auto font-semibold">
                             This is the missing link in your healing journey. Experience the difference of integrated, whole-person care.
                         </p>
-                        <motion.a
-                            href="/appointment"
+                        <motion.button
+                            onClick={() => openBooking('Experience the Difference', 'Consultation')}
                             whileHover={{ scale: 1.05 }}
                             whileTap={{ scale: 0.95 }}
                             className="inline-block bg-gradient-to-r from-primary-600 to-rose-500 text-white font-bold py-4 px-10 rounded-full shadow-lg hover:shadow-2xl transition-all duration-300"
                         >
                             Experience the Difference
-                        </motion.a>
+                        </motion.button>
                     </motion.div>
                 </div>
             </div>

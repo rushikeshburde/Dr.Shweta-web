@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, Zap, Heart, Crown } from 'lucide-react';
+import { useBooking } from './BookingContext';
 
 const fadeUp = {
     hidden: { opacity: 0, y: 40 },
@@ -97,6 +98,7 @@ const programs = [
 ];
 
 const ChooseYourJourney = () => {
+    const { openBooking } = useBooking();
     return (
         <section id="choose-journey" className="relative overflow-hidden bg-white">
             <div className="absolute inset-0 overflow-hidden">
@@ -139,14 +141,14 @@ const ChooseYourJourney = () => {
                 ))}
             </div>
 
-            <div className="relative z-10 py-24 md:py-32">
+            <div className="relative z-10 py-12 md:py-16">
                 <div className="container mx-auto px-4">
                     <motion.div
                         variants={fadeUp}
                         initial="hidden"
                         whileInView="show"
                         viewport={{ once: true, margin: '-100px' }}
-                        className="max-w-4xl mx-auto text-center mb-20"
+                        className="max-w-4xl mx-auto text-center mb-10"
                     >
                         <motion.h2
                             className="text-sm md:text-base font-semibold text-primary-600 uppercase tracking-widest mb-4"
@@ -185,7 +187,7 @@ const ChooseYourJourney = () => {
                         initial="hidden"
                         whileInView="show"
                         viewport={{ once: true, margin: '-100px' }}
-                        className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-20"
+                        className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-10"
                     >
                         {programs.map((program, index) => (
                             <motion.div
@@ -269,10 +271,8 @@ const ChooseYourJourney = () => {
                                         </p>
                                     </div>
 
-                                    <motion.a
-                                        href="/appointment"
-                                        whileHover={{ scale: 1.05 }}
-                                        whileTap={{ scale: 0.95 }}
+                                    <button
+                                        onClick={() => openBooking(program.title, program.price)}
                                         className={`w-full py-3 px-6 rounded-full font-bold text-white text-center transition-all duration-300 ${
                                             program.popular
                                                 ? `bg-gradient-to-r ${program.color} shadow-lg hover:shadow-2xl`
@@ -280,7 +280,7 @@ const ChooseYourJourney = () => {
                                         }`}
                                     >
                                         {program.ctaText}
-                                    </motion.a>
+                                    </button>
                                 </div>
                             </motion.div>
                         ))}
@@ -299,14 +299,12 @@ const ChooseYourJourney = () => {
                         <p className="text-lg text-slate-700 mb-6 leading-relaxed">
                             Start with a free 15-minute consultation call. We'll understand your unique situation and recommend the perfect program for your healing journey.
                         </p>
-                        <motion.a
-                            href="/appointment"
-                            whileHover={{ scale: 1.05 }}
-                            whileTap={{ scale: 0.95 }}
+                        <button
+                            onClick={() => openBooking('Free Consultation Call', 'FREE')}
                             className="inline-block bg-gradient-to-r from-primary-600 to-rose-500 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-2xl transition-all duration-300"
                         >
                             Schedule Free Consultation
-                        </motion.a>
+                        </button>
                     </motion.div>
                 </div>
             </div>

@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Heart, Brain, Zap, Shield } from 'lucide-react';
+import { useBooking } from './BookingContext';
 
 const fadeUp = {
     hidden: { opacity: 0, y: 40 },
@@ -45,6 +46,7 @@ const stats = [
 ];
 
 const TheRealProblem = () => {
+    const { openBooking } = useBooking();
     return (
         <section id="the-real-problem" className="relative overflow-hidden bg-white">
             {/* ── BACKGROUND GRADIENT & ANIMATED SHAPES ────────────────── */}
@@ -93,7 +95,7 @@ const TheRealProblem = () => {
             </div>
 
             {/* ── CONTENT ──────────────────────────────────────────────── */}
-            <div className="relative z-10 py-24 md:py-32">
+            <div className="relative z-10 py-12 md:py-16">
                 <div className="container mx-auto px-4">
                     {/* Header Section */}
                     <motion.div
@@ -101,7 +103,7 @@ const TheRealProblem = () => {
                         initial="hidden"
                         whileInView="show"
                         viewport={{ once: true, margin: '-100px' }}
-                        className="max-w-3xl mx-auto text-center mb-16"
+                        className="max-w-3xl mx-auto text-center mb-8"
                     >
                         <motion.h2
                             className="text-sm md:text-base font-semibold text-primary-600 uppercase tracking-widest mb-4"
@@ -134,7 +136,7 @@ const TheRealProblem = () => {
                     </motion.div>
 
                     {/* Main Content */}
-                    <div className="grid md:grid-cols-2 gap-12 items-center mb-20">
+                    <div className="grid md:grid-cols-2 gap-6 items-center mb-10">
                         {/* Left Column - Text */}
                         <motion.div
                             variants={fadeUp}
@@ -188,11 +190,15 @@ const TheRealProblem = () => {
 
                                 {/* Center icon */}
                                 <motion.div
-                                    className="relative z-10 w-32 h-32 rounded-full bg-gradient-to-br from-primary-500 to-rose-500 flex items-center justify-center shadow-2xl"
-                                    animate={{ scale: [1, 1.1, 1] }}
-                                    transition={{ duration: 3, repeat: Infinity }}
+                                    className="relative z-10 w-48 h-48 rounded-full overflow-hidden shadow-2xl border-4 border-white"
+                                    animate={{ scale: [1, 1.05, 1] }}
+                                    transition={{ duration: 4, repeat: Infinity }}
                                 >
-                                    <Heart className="w-16 h-16 text-white" />
+                                    <img 
+                                        src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=400&q=80" 
+                                        alt="Mind-Body Connection" 
+                                        className="w-full h-full object-cover"
+                                    />
                                 </motion.div>
 
                                 {/* Orbiting elements */}
@@ -279,19 +285,19 @@ const TheRealProblem = () => {
                         initial="hidden"
                         whileInView="show"
                         viewport={{ once: true, margin: '-100px' }}
-                        className="text-center mt-20"
+                        className="text-center mt-10"
                     >
                         <p className="text-xl text-slate-700 mb-8 max-w-2xl mx-auto">
                             It's time to go beyond symptom management and address the real root cause of your health challenges.
                         </p>
-                        <motion.a
-                            href="/appointment"
+                        <motion.button
+                            onClick={() => openBooking('Healing Journey', 'Consultation')}
                             whileHover={{ scale: 1.05 }}
                             whileTap={{ scale: 0.95 }}
                             className="inline-block bg-gradient-to-r from-primary-600 to-rose-500 text-white font-bold py-4 px-10 rounded-full shadow-lg hover:shadow-2xl transition-all duration-300"
                         >
                             Start Your Healing Journey
-                        </motion.a>
+                        </motion.button>
                     </motion.div>
                 </div>
             </div>

@@ -41,7 +41,7 @@ const ProblemSection = () => {
     ];
 
     return (
-        <section className="py-24 relative overflow-hidden bg-slate-50">
+        <section className="py-12 relative overflow-hidden bg-slate-50">
             {/* Background Decorations */}
             <div className="absolute top-0 left-0 w-full h-full pointer-events-none opacity-40">
                 <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary-100 rounded-full blur-[120px]" />
@@ -53,7 +53,7 @@ const ProblemSection = () => {
                     initial="hidden" 
                     whileInView="show" 
                     viewport={{ once: true }}
-                    className="text-center max-w-3xl mx-auto mb-16"
+                    className="text-center max-w-3xl mx-auto mb-8"
                 >
                     <motion.span variants={fadeUp} className="text-primary-600 font-bold tracking-[0.2em] uppercase text-sm mb-4 block">
                         YOU ARE NOT ALONE
@@ -92,7 +92,7 @@ const ProblemSection = () => {
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
                     transition={{ delay: 0.5, duration: 0.8 }}
-                    className="mt-20 text-center"
+                    className="mt-10 text-center"
                 >
                     <div className="inline-flex items-center gap-3 px-8 py-4 bg-white rounded-full shadow-lg border border-primary-100">
                         <Heart className="text-rose-500 fill-rose-500 animate-pulse" size={24} />

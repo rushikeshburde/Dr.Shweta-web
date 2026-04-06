@@ -6,9 +6,9 @@ import { Linkedin, Twitter, Facebook, Plus } from 'lucide-react';
 const Team = () => {
   return (
     <>
-      <section id="team" className="py-20 bg-slate-50 border-t border-slate-100 ">
+      <section id="team" className="py-10 bg-slate-50 border-t border-slate-100 ">
         <div className="container mx-auto px-4">
-          {/* <div className="text-center mb-16">
+          {/* <div className="text-center mb-8">
  <h2 className="text-primary-500 font-semibold tracking-wide uppercase mb-3">Our Experts</h2>
  <h3 className="text-4xl font-bold text-slate-900 ">Meet Our Specialists</h3>
  <p className="text-slate-600 mt-4 max-w-2xl mx-auto">

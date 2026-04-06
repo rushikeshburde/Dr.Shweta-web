@@ -5,7 +5,7 @@ import { WHY_CHOOSE_US } from '../constants';
 
 const WhyChooseUs = () => {
   return (
-    <section className="py-20 bg-primary-50 relative overflow-hidden">
+    <section className="py-10 bg-primary-50 relative overflow-hidden">
       {/* Background Image with 70% opacity */}
       <div
         className="absolute inset-0 z-0 opacity-70"
@@ -17,7 +17,7 @@ const WhyChooseUs = () => {
       />
 
       <div className="container mx-auto px-4 z-10 relative">
-        <div className="text-center mb-16">
+        <div className="text-center mb-8">
           <motion.h2
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}

@@ -5,9 +5,9 @@ const logo = '/logo dr.png';
 
 const Footer = () => {
   return (
-    <footer className="bg-slate-900 text-slate-300 pt-20 pb-10 border-t border-slate-800">
+    <footer className="bg-primary-900 text-slate-100 pt-10 pb-10 border-t border-primary-800">
       <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
 
           {/* Brand */}
           <div className="text-center md:text-left">
@@ -18,7 +18,7 @@ const Footer = () => {
                 className="h-20 w-auto object-contain brightness-0 invert"
               />
             </Link>
-            <p className="mb-6 text-slate-400">
+            <p className="mb-6 text-slate-200/80">
               Providing world-class healthcare with a focus on patient comfort and advanced medical treatments.
             </p>
             <div className="flex justify-center md:justify-start space-x-4">
@@ -77,7 +77,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-500">
+        <div className="border-t border-primary-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-300/50">
           <p>&copy; {new Date().getFullYear()} Dr. Shweta Dubey. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-white">Privacy Policy</a>
@@ -90,7 +90,7 @@ const Footer = () => {
 };
 
 const SocialLink = ({ icon }: { icon: React.ReactNode }) => (
-  <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-primary-500 hover:text-white transition-all duration-300">
+  <a href="#" className="w-10 h-10 rounded-full bg-primary-800 flex items-center justify-center text-slate-100 hover:bg-rose-400 hover:text-white transition-all duration-300">
     {icon}
   </a>
 );
