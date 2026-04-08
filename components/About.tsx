@@ -107,7 +107,7 @@ const About = ({ showHeroBanner = true }: { showHeroBanner?: boolean }) => {
                             </motion.p>
 
                             <motion.div variants={stagger} className="space-y-6">
-                                <TimelineItem icon={<Building size={20} />} year="2010" title="Founded Dr. Shweta Dubey Clinic" description="Established a practice dedicated to bringing premium holistic healthcare standards to the community." />
+                                <TimelineItem icon={<Building size={20} />} year="2010" title="Founded Dr Shweta Holistic Healing Hub" description="Established a practice dedicated to bringing premium holistic healthcare standards to the community." />
                                 <TimelineItem icon={<GraduationCap size={20} />} year="2008" title="BHMS & Advanced Training" description="BHMS / DIMAP / Wellness Coach. Advanced training in Mind-Body Medicine. Practitioner of NLP principles. Clinical experience in integrative and holistic healing." />
                                 <TimelineItem icon={<Award size={20} />} year="2015" title="Mind-Body Healing Certification" description="Specialized certification in psychosomatic medicine and cognitive restructuring for chronic disease management." />
                             </motion.div>
