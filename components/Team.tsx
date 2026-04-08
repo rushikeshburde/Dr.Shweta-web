@@ -67,4 +67,10 @@ const Team = () => {
   );
 };
 
+const SocialLink = ({ href, icon }: { href: string; icon: React.ReactNode }) => (
+  <a href={href} className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center text-white hover:bg-white hover:text-primary-900 transition-all duration-300">
+    {icon}
+  </a>
+);
+
 export default Team;

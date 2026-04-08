@@ -36,21 +36,31 @@ const Navbar: React.FC = () => {
             <header className={`navbar-wrapper${scrolled ? ' scrolled' : ''}`}>
                 <div className="navbar-inner">
                     {/* Logo */}
-                    <Link to="/" className="navbar-logo" aria-label="Dr. Shweta – Home">
+                    <a href="/" className="navbar-logo" aria-label="Dr. Shweta – Home">
                         <img src={logo} alt="Dr. Shweta Logo" />
-                    </Link>
+                    </a>
 
                     {/* Desktop links */}
                     <ul className="navbar-links" role="menubar">
                         {regularLinks.map(link => (
                             <li key={link.href} role="none">
-                                <Link
-                                    role="menuitem"
-                                    to={link.href}
-                                    className={`nav-link${location.pathname === link.href ? ' active' : ''}`}
-                                >
-                                    <span className="nav-link-text">{link.name}</span>
-                                </Link>
+                                {link.href === '/' ? (
+                                    <a
+                                        role="menuitem"
+                                        href="/"
+                                        className={`nav-link${location.pathname === '/' ? ' active' : ''}`}
+                                    >
+                                        <span className="nav-link-text">{link.name}</span>
+                                    </a>
+                                ) : (
+                                    <Link
+                                        role="menuitem"
+                                        to={link.href}
+                                        className={`nav-link${location.pathname === link.href ? ' active' : ''}`}
+                                    >
+                                        <span className="nav-link-text">{link.name}</span>
+                                    </Link>
+                                )}
                             </li>
                         ))}
                     </ul>
@@ -82,13 +92,23 @@ const Navbar: React.FC = () => {
                     <ul className="mobile-link-list">
                         {regularLinks.map(link => (
                             <li key={link.href}>
-                                <Link
-                                    to={link.href}
-                                    className={`mobile-nav-link${location.pathname === link.href ? ' active' : ''}`}
-                                    onClick={() => setMenuOpen(false)}
-                                >
-                                    {link.name}
-                                </Link>
+                                {link.href === '/' ? (
+                                    <a
+                                        href="/"
+                                        className={`mobile-nav-link${location.pathname === '/' ? ' active' : ''}`}
+                                        onClick={() => setMenuOpen(false)}
+                                    >
+                                        {link.name}
+                                    </a>
+                                ) : (
+                                    <Link
+                                        to={link.href}
+                                        className={`mobile-nav-link${location.pathname === link.href ? ' active' : ''}`}
+                                        onClick={() => setMenuOpen(false)}
+                                    >
+                                        {link.name}
+                                    </Link>
+                                )}
                             </li>
                         ))}
                         <li>

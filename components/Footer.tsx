@@ -11,13 +11,13 @@ const Footer = () => {
 
           {/* Brand */}
           <div className="text-center md:text-left">
-            <Link to="/" className="inline-block mb-6 mx-auto md:mx-0">
+            <a href="/" className="inline-block mb-6 mx-auto md:mx-0">
               <img
                 src={logo}
                 alt="Dr. Shweta Logo"
-                className="h-20 w-auto object-contain brightness-0 invert"
+                className="h-[150px] w-auto object-contain"
               />
-            </Link>
+            </a>
             <p className="mb-6 text-slate-200/80">
               Providing world-class healthcare with a focus on patient comfort and advanced medical treatments.
             </p>

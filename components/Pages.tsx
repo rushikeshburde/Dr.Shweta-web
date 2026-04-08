@@ -51,7 +51,6 @@ export const AboutPage = () => {
         <div className="pt-10">
             <About />
             <Team />
-            <WhyChooseUs />
             <DiscoveryCTA />
         </div>
     );
