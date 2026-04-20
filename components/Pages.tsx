@@ -17,8 +17,6 @@ import ChooseYourJourney from './ChooseYourJourney';
 import StatsHighlight from './StatsHighlight';
 import DiscoveryCTA from './DiscoveryCTA';
 
-import ForWho from './ForWho';
-
 // Scroll to top on route change
 const useScrollToTop = () => {
     useEffect(() => {
@@ -31,15 +29,18 @@ export const HomePage = () => {
     return (
         <>
             <Hero />
-            <ProblemSection />
-            <WhatMakesThisDifferent />
-            <TheMethod />
-            <ForWho />
-            <ChooseYourJourney />
             <About showHeroBanner={false} />
-            <Testimonials showMoreStories={false} showStats={false} showHero={false} showHeartCTA={false} />
-            <FAQ />
+            <ProblemSection />
+            <Services />
+            <TheRealProblem />
+            <WhatMakesThisDifferent />
+            <Team />
+            <TheMethod />
             <DiscoveryCTA />
+            <Testimonials showMoreStories={false} showStats={false} showHero={false} showHeartCTA={false} />
+
+            <Appointment showHeroBanner={false} showContactCards={false} />
+            <FAQ />
         </>
     );
 };

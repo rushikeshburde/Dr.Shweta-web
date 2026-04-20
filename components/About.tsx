@@ -1,41 +1,142 @@
 import React from 'react';
+import { motion } from 'framer-motion';
+import { Award, GraduationCap, Building, Leaf, Heart, Brain, ShieldCheck, HeartPulse, Apple, Activity } from 'lucide-react';
+
+const fadeUp = {
+    hidden: { opacity: 0, y: 40 },
+    show: { opacity: 1, y: 0, transition: { duration: 0.7, ease: 'easeOut' } },
+};
+
+const stagger = {
+    hidden: {},
+    show: { transition: { staggerChildren: 0.15 } },
+};
 
 const About = ({ showHeroBanner = true }: { showHeroBanner?: boolean }) => {
     return (
-        <section id="about" className="py-20">
-            <div className="container-custom">
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                    <div>
-                        <div className="bg-grad-custom rounded-3xl aspect-[5/6] relative overflow-hidden shadow-[0_24px_50px_rgba(107,63,160,0.15)]">
-                            <img src="/dr-shweta-dubey.jpg" alt="Dr. Shweta Dubey" className="w-full h-full object-cover" />
-                        </div>
-                    </div>
-                    <div>
-                        <div className="tag-custom">Meet Your Healer</div>
-                        <h2 className="h2-custom text-[#1a0a2e] mb-4.5">Dr. Shweta Dubey</h2>
-                        <p className="text-[14px] font-bold text-[#a1517a] uppercase tracking-widest mb-6">BHMS · DIMAP · Practitioner of NLP Principles</p>
-                        
-                        <div className="text-[16px] text-[#555] leading-[1.8] flex flex-col gap-4">
-                            <p>With over 18 years of clinical experience, Dr. Shweta Dubey has helped thousands of women rediscover their health and vitality. She is not just a homeopathic physician; she is a dedicated guide for women navigating complex hormonal and emotional health challenges.</p>
-                            <p>Her journey into holistic healing was driven by a deep realization: that physical symptoms are often the body's way of communicating unresolved emotional shocks and lifestyle imbalances. By combining classical homeopathy with GNM (German New Medicine) and Mind-Method techniques, she creates a space where real, permanent healing can happen.</p>
-                            <p>Dr. Shweta specializes in treating chronic gynecological disorders — specifically PCOS, Fibroids, Endometriosis, and Infertility — by addressing the root emotional conflicts and providing gentle, effective homeopathic care.</p>
-                        </div>
+        <section id="about" className="relative overflow-hidden bg-white">
 
-                        <div className="grid grid-cols-2 gap-4 mt-8">
-                            <div className="p-4 bg-[#fdf6ff] rounded-2xl border border-[#f0eaff]">
-                                <span className="text-[20px] font-bold text-[#6b3fa0] block">18+ Years</span>
-                                <span className="text-[13px] text-[#888]">Clinical Excellence</span>
-                            </div>
-                            <div className="p-4 bg-[#fdf6ff] rounded-2xl border border-[#f0eaff]">
-                                <span className="text-[20px] font-bold text-[#6b3fa0] block">1500+</span>
-                                <span className="text-[13px] text-[#888]">Women Healed</span>
-                            </div>
+            {/* ── HERO BANNER ─────────────────────────────────────── */}
+            {showHeroBanner && (
+                <div
+                    className="relative py-16 bg-cover bg-center"
+                    style={{
+                        backgroundImage:
+                            "url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80')",
+                    }}
+                >
+                    <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-white/60 to-white" />
+                    {/* Floating flowers */}
+                    {['🌸', '🌺', '🌼', '🌻', '🌹'].map((f, i) => (
+                        <motion.div
+                            key={i}
+                            className="absolute text-4xl select-none pointer-events-none"
+                            style={{ left: `${10 + i * 18}%`, top: `${15 + (i % 2) * 30}%` }}
+                            animate={{ y: [0, -18, 0], rotate: [0, 10, -10, 0] }}
+                            transition={{ duration: 5 + i, repeat: Infinity, ease: 'easeInOut' }}
+                        >
+                            {f}
+                        </motion.div>
+                    ))}
+                    <div className="container mx-auto px-4 relative z-10 text-center">
+                        <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-2xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none">
+                            <motion.p
+                                initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}
+                                className="text-slate-900 font-semibold tracking-widest uppercase mb-3"
+                            >
+                                About The Doctor
+                            </motion.p>
+                            <motion.h1
+                                initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
+                                className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight"
+                            >
+                                Healing <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-rose-400">Mind</span> & Body, Naturally
+                            </motion.h1>
                         </div>
                     </div>
                 </div>
+            )}
+
+            {/* ── DOCTOR INTRO ────────────────────────────────────── */}
+            <div
+                className="py-12 relative bg-cover bg-center"
+                style={{
+                    backgroundImage:
+                        "url('https://images.unsplash.com/photo-1490750967868-88df5691cc1c?auto=format&fit=crop&w=1600&q=80')",
+                }}
+            >
+                <div className="absolute inset-0 bg-white/88" />
+                <div className="container mx-auto px-4 relative z-10">
+                    <div className="grid lg:grid-cols-2 gap-8 items-center">
+                        {/* Image */}
+                        <motion.div
+                            variants={fadeUp} initial="hidden" whileInView="show" viewport={{ once: true }}
+                            className="relative"
+                        >
+                            <div className="absolute -top-6 -left-6 w-32 h-32 rounded-full bg-primary-100 blur-2xl opacity-70" />
+                            <div className="absolute -bottom-6 -right-6 w-32 h-32 rounded-full bg-rose-100 blur-2xl opacity-70" />
+                            <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl group">
+                                <img
+                                    src="/dr-shweta-dubey.jpg"
+                                    alt="Dr. Shweta Dubey"
+                                    className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105"
+                                />
+                                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-slate-900/80 to-transparent p-8">
+                                    <h3 className="text-white text-2xl font-bold">Dr. Shweta Dubey</h3>
+                                    <p className="text-slate-300">Homeopath & Mind-Body Healing Specialist</p>
+                                </div>
+                            </div>
+                        </motion.div>
+
+                        {/* Content */}
+                        <motion.div variants={stagger} initial="hidden" whileInView="show" viewport={{ once: true }}>
+                            <div className="bg-white/40 md:bg-transparent backdrop-blur-md md:backdrop-blur-none p-8 md:p-0 rounded-[2rem] inline-block w-full max-w-xl mx-auto shadow-xl shadow-slate-200/20 md:shadow-none border border-white/60 md:border-none mb-8 lg:mb-0">
+                                {showHeroBanner && (
+                                    <motion.h2 variants={fadeUp} className="text-slate-900 font-semibold tracking-wide uppercase mb-3">
+                                        Our Story
+                                    </motion.h2>
+                                )}
+                                <motion.h3 variants={fadeUp} className="text-4xl font-bold text-slate-900">
+                                    Dedicated to Your Health & Inner Balance
+                                </motion.h3>
+                            </div>
+                            <motion.p variants={fadeUp} className="text-slate-600 mb-6 leading-relaxed text-lg mt-6">
+                                Dr. Shweta Dubey is an integrative healing practitioner with 18+ years of experience, combining homeopathy with mind-conditioning techniques to treat diseases at their root cause. Her approach focuses on emotional, neurological, and physiological factors, helping 1,500+ patients achieve holistic wellness.                            </motion.p>
+                            <motion.p variants={fadeUp} className="text-slate-600 mb-8 leading-relaxed">
+                                With over 18 years of experience, she has helped 1,500+ patients rediscover wellness through personalized homeopathic care, emotional conflict resolution, and lifestyle guidance rooted in mind-body science.
+                            </motion.p>
+
+                            <motion.div variants={stagger} className="space-y-6">
+                                <TimelineItem icon={<Building size={20} />} year="2010" title="Founded Dr Shweta Holistic Healing Hub" description="Established a practice dedicated to bringing premium holistic healthcare standards to the community." />
+                                <TimelineItem icon={<GraduationCap size={20} />} year="2008" title="BHMS & Advanced Training" description="BHMS / DIMAP / Wellness Coach. Advanced training in Mind-Body Medicine. Practitioner of NLP principles. Clinical experience in integrative and holistic healing." />
+                                <TimelineItem icon={<Award size={20} />} year="2015" title="Mind-Body Healing Certification" description="Specialized certification in psychosomatic medicine and cognitive restructuring for chronic disease management." />
+                            </motion.div>
+                        </motion.div>
+                    </div>
+                </div>
             </div>
+
+
+
+
+
         </section>
     );
 };
+
+const TimelineItem = ({ icon, year, title, description }: { icon: React.ReactNode; year: string; title: string; description: string }) => (
+    <motion.div variants={fadeUp} className="flex gap-4 items-start group">
+        <div className="flex-shrink-0 w-12 h-12 rounded-full bg-slate-100 text-primary-600 flex items-center justify-center group-hover:bg-primary-500 group-hover:text-white transition-colors duration-300">
+            {icon}
+        </div>
+        <div>
+            <div className="flex items-center gap-2 mb-1">
+                <span className="text-sm font-bold text-primary-500">{year}</span>
+                <h4 className="font-bold text-slate-900">{title}</h4>
+            </div>
+            <p className="text-sm text-slate-500">{description}</p>
+        </div>
+    </motion.div>
+);
 
 export default About;
