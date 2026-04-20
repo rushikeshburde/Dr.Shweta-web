@@ -1,98 +1,54 @@
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { Facebook, Twitter, Instagram, Linkedin, MapPin, Phone, Mail, Clock } from 'lucide-react';
 
-const logo = '/logo dr.png';
+const Footer: React.FC = () => {
+    return (
+        <footer className="bg-[#0f0520] py-12 md:py-16">
+            <div className="container-custom">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-10">
+                    <div className="lg:col-span-2">
+                        <Link to="/" className="font-playfair text-2xl font-bold text-[#c9b8e0]">
+                            Dr. <span className="text-[#f0a8cb]">Shweta</span>
+                        </Link>
+                        <p className="text-sm text-[#888] leading-relaxed mt-3 max-w-[280px]">
+                            Homeopathic Physician · Life Coach · Health Coach. Helping women heal completely — mind, body, and medicine.
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h4 className="text-[#ddd] text-[13px] font-bold tracking-widest uppercase mb-4">Quick Links</h4>
+                        <div className="flex flex-col gap-2.5">
+                            <a href="#about" className="text-[#888] text-sm hover:text-[#d4aaff] transition-colors">About</a>
+                            <a href="#pillars" className="text-[#888] text-sm hover:text-[#d4aaff] transition-colors">How It Works</a>
+                            <a href="#packages" className="text-[#888] text-sm hover:text-[#d4aaff] transition-colors">Packages</a>
+                            <a href="#faq" className="text-[#888] text-sm hover:text-[#d4aaff] transition-colors">FAQ</a>
+                        </div>
+                    </div>
 
-const Footer = () => {
-  return (
-    <footer className="bg-primary-900 text-slate-100 pt-10 pb-10 border-t border-primary-800">
-      <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                    <div>
+                        <h4 className="text-[#ddd] text-[13px] font-bold tracking-widest uppercase mb-4">Connect</h4>
+                        <div className="flex flex-col gap-2.5">
+                            <a href="#" className="text-[#888] text-sm hover:text-[#d4aaff] transition-colors">Instagram</a>
+                            <a href="#" className="text-[#888] text-sm hover:text-[#d4aaff] transition-colors">YouTube</a>
+                            <Link to="/appointment" className="text-[#888] text-sm hover:text-[#d4aaff] transition-colors">Free Discovery Call</Link>
+                            <a href="mailto:connect@drshwetaempowers.com" className="text-[#888] text-sm hover:text-[#d4aaff] transition-colors">Email Me</a>
+                        </div>
+                    </div>
+                </div>
 
-          {/* Brand */}
-          <div className="text-center md:text-left">
-            <a href="/" className="inline-block mb-6 mx-auto md:mx-0">
-              <img
-                src={logo}
-                alt="Dr. Shweta Logo"
-                className="h-[150px] w-auto object-contain"
-              />
-            </a>
-            <p className="mb-6 text-slate-200/80">
-              Providing world-class healthcare with a focus on patient comfort and advanced medical treatments.
-            </p>
-            <div className="flex justify-center md:justify-start space-x-4">
-              <SocialLink icon={<Facebook size={20} />} />
-              <SocialLink icon={<Twitter size={20} />} />
-              <SocialLink icon={<Instagram size={20} />} />
-              <SocialLink icon={<Linkedin size={20} />} />
+                <hr className="border-none border-t border-white/5 mb-6" />
+
+                <div className="flex flex-col md:flex-row justify-between items-center text-[13px] text-[#555] gap-2.5">
+                    <span>© {new Date().getFullYear()} Dr. Shweta. All rights reserved.</span>
+                    <span>Made with 💜 for women who deserve to heal.</span>
+                </div>
+
+                <p className="text-[12px] text-[#444] mt-4 leading-relaxed max-w-[700px]">
+                    Disclaimer: The information on this website is for educational purposes only and does not constitute medical advice. Homeopathic coaching and wellness services are complementary in nature and do not replace professional medical diagnosis or treatment. Please consult your physician for any medical concerns.
+                </p>
             </div>
-          </div>
-
-          {/* Quick Links */}
-          <div className="text-center md:text-left">
-            <h4 className="text-white font-bold mb-6">Quick Links</h4>
-            <ul className="space-y-3">
-              <li><a href="#" className="hover:text-primary-400 transition-colors">About Us</a></li>
-              <li><a href="#" className="hover:text-primary-400 transition-colors">Our Doctors</a></li>
-              <li><a href="#" className="hover:text-primary-400 transition-colors">Services</a></li>
-              <li><a href="#" className="hover:text-primary-400 transition-colors">Appointment</a></li>
-              <li><a href="#" className="hover:text-primary-400 transition-colors">Contact</a></li>
-            </ul>
-          </div>
-
-          {/* Contact */}
-          <div className="text-center md:text-left">
-            <h4 className="text-white font-bold mb-6">Contact Us</h4>
-            <ul className="space-y-4">
-              <li className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
-                <MapPin className="text-primary-500 flex-shrink-0" size={20} />
-                <span>123 Medical Center Dr,<br /> Beverly Hills, CA 90210</span>
-              </li>
-              <li className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
-                <Phone className="text-primary-500 flex-shrink-0" size={20} />
-                <span>+91 98765 43210</span>
-              </li>
-              <li className="flex flex-col md:flex-row items-center md:items-start gap-2 md:gap-3">
-                <Mail className="text-primary-500 flex-shrink-0" size={20} />
-                <span className="break-all md:break-normal">connect@drshwetaempowers.com</span>
-              </li>
-            </ul>
-          </div>
-
-          {/* Hours */}
-          <div className="text-center md:text-left">
-            <h4 className="text-white font-bold mb-6">Working Hours</h4>
-            <ul className="space-y-3">
-              <li className="flex justify-between">
-                <span>Mon - Fri</span>
-                <span className="text-white">12:00 PM - 2:00 PM</span>
-              </li>
-              <li className="flex justify-between">
-                <span>Sat - Sun</span>
-                <span className="text-white">12:00 PM - 5:00 PM</span>
-              </li>
-
-            </ul>
-          </div>
-        </div>
-
-        <div className="border-t border-primary-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-300/50">
-          <p>&copy; {new Date().getFullYear()} Dr. Shweta Dubey. All rights reserved.</p>
-          <div className="flex space-x-6 mt-4 md:mt-0">
-            <a href="#" className="hover:text-white">Privacy Policy</a>
-            <a href="#" className="hover:text-white">Terms of Service</a>
-          </div>
-        </div>
-      </div>
-    </footer>
-  );
+        </footer>
+    );
 };
-
-const SocialLink = ({ icon }: { icon: React.ReactNode }) => (
-  <a href="#" className="w-10 h-10 rounded-full bg-primary-800 flex items-center justify-center text-slate-100 hover:bg-rose-400 hover:text-white transition-all duration-300">
-    {icon}
-  </a>
-);
 
 export default Footer;

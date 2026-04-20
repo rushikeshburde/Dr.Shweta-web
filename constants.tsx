@@ -4,10 +4,10 @@ import { Service, Testimonial, FaqItem, Stat, ProcessStep, WhyChooseItem, VideoT
 
 export const NAV_LINKS = [
   { name: 'Home', href: '/' },
-  { name: 'About', href: '/about' },
   { name: 'Services', href: '/services' },
   { name: 'Process', href: '/process' },
   { name: 'Reviews', href: '/testimonials' },
+  { name: 'About', href: '/about' },
   { name: 'Book Appointment', href: '/appointment' },
 ];
 
@@ -157,24 +157,24 @@ export const TESTIMONIALS: Testimonial[] = [
 export const VIDEO_TESTIMONIALS: VideoTestimonial[] = [
   {
     id: 1,
-    name: 'John Doe',
+    name: 'Patient Review 1',
     role: 'Recovered Patient',
-    thumbnail: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-    videoUrl: '#',
+    thumbnail: '',
+    videoUrl: '/review1.mp4',
   },
   {
     id: 2,
-    name: 'Amanda Smith',
-    role: 'Routine Checkup',
-    thumbnail: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-    videoUrl: '#',
+    name: 'Patient Review 2',
+    role: 'Recovered Patient',
+    thumbnail: '',
+    videoUrl: '/review2.mp4',
   },
   {
     id: 3,
-    name: 'Robert Wilson',
-    role: 'Surgery Patient',
-    thumbnail: 'https://images.unsplash.com/photo-1516574187841-693083f69802?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-    videoUrl: '#',
+    name: 'Patient Review 3',
+    role: 'Recovered Patient',
+    thumbnail: '',
+    videoUrl: '/review3.mp4',
   },
 ];
 

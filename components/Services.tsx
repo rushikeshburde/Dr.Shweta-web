@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
-import { useBooking } from './BookingContext';
+import { useNavigate } from 'react-router-dom';
 import { SERVICES } from '../constants';
 
 const fadeUp = {
@@ -23,7 +23,7 @@ const benefits = [
 
 
 const Services = () => {
-    const { openBooking } = useBooking();
+    const navigate = useNavigate();
 
     return (
         <section id="services" className="relative overflow-hidden bg-white">
@@ -114,7 +114,7 @@ const Services = () => {
                                     <h4 className="text-xl font-bold text-slate-900 mb-4 capitalize leading-tight group-hover:text-primary-600 transition-colors">{service.title}</h4>
                                     <p className="text-slate-600 mb-8 leading-relaxed text-sm lg:text-base">{service.description}</p>
                                     <button 
-                                        onClick={() => openBooking(service.title, 'Contact for Pricing')}
+                                        onClick={() => navigate('/appointment')}
                                         className="inline-flex items-center gap-2 text-primary-600 font-bold group-hover:gap-3 transition-all"
                                     >
                                         <span className="border-b-2 border-primary-100 group-hover:border-primary-500 transition-colors">Book Consultation</span>

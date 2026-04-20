@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Heart, Brain, Zap, Shield } from 'lucide-react';
-import { useBooking } from './BookingContext';
+import { useNavigate } from 'react-router-dom';
 
 const fadeUp = {
     hidden: { opacity: 0, y: 40 },
@@ -46,7 +46,7 @@ const stats = [
 ];
 
 const TheRealProblem = () => {
-    const { openBooking } = useBooking();
+    const navigate = useNavigate();
     return (
         <section id="the-real-problem" className="relative overflow-hidden bg-white">
             {/* ── BACKGROUND GRADIENT & ANIMATED SHAPES ────────────────── */}
@@ -291,7 +291,7 @@ const TheRealProblem = () => {
                             It's time to go beyond symptom management and address the real root cause of your health challenges.
                         </p>
                         <motion.button
-                            onClick={() => openBooking('Healing Journey', 'Consultation')}
+                            onClick={() => navigate('/appointment')}
                             whileHover={{ scale: 1.05 }}
                             whileTap={{ scale: 0.95 }}
                             className="inline-block bg-gradient-to-r from-primary-600 to-rose-500 text-white font-bold py-4 px-10 rounded-full shadow-lg hover:shadow-2xl transition-all duration-300"

@@ -1,106 +1,58 @@
 import React from 'react';
-import { motion } from 'framer-motion';
-import { Moon, Briefcase, Scale, FlaskConical, ClipboardCheck, UserX, Heart } from 'lucide-react';
-
-const fadeUp = {
-    hidden: { opacity: 0, y: 30 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: 'easeOut' } },
-};
-
-const stagger = {
-    hidden: {},
-    show: { transition: { staggerChildren: 0.1 } },
-};
+import { Link } from 'react-router-dom';
 
 const ProblemSection = () => {
     const problems = [
         {
-            icon: <Moon className="w-8 h-8" />,
-            text: "You wake up exhausted even after 8 hours of sleep — and you don't know why."
+            icon: "💊",
+            text: '"My only options are hormonal medicines or surgery — no one talks about healing."'
         },
         {
-            icon: <Briefcase className="w-8 h-8" />,
-            text: "You're holding everything together at work — but silently falling apart inside."
+            icon: "😔",
+            text: '"My periods are so painful I can\'t function. Doctors say it\'s normal. It\'s not."'
         },
         {
-            icon: <Scale className="w-8 h-8" />,
-            text: "Your weight just won't move no matter how carefully you eat or exercise."
+            icon: "⏱️",
+            text: '"The doctor sees me for 10 minutes and hands me a prescription. Nobody listens."'
         },
         {
-            icon: <FlaskConical className="w-8 h-8" />,
-            text: "You've tried medicines, diets, and gym routines — but nothing lasts."
+            icon: "😰",
+            text: '"I\'ve been trying to conceive for years. The emotional toll is breaking me."'
         },
         {
-            icon: <ClipboardCheck className="w-8 h-8" />,
-            text: "Your reports say \"borderline\" but you feel terrible every single day."
+            icon: "🔁",
+            text: '"I\'ve tried everything — Ayurveda, diet changes, doctors — nothing lasts."'
         },
         {
-            icon: <UserX className="w-8 h-8" />,
-            text: "You feel disconnected from yourself — no peace, no joy, just surviving."
+            icon: "💔",
+            text: '"I feel like my body is working against me. I\'ve stopped trusting myself."'
         }
     ];
 
     return (
-        <section className="py-12 relative overflow-hidden bg-slate-50">
-            {/* Background Decorations */}
-            <div className="absolute top-0 left-0 w-full h-full pointer-events-none opacity-40">
-                <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary-100 rounded-full blur-[120px]" />
-                <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-rose-100 rounded-full blur-[120px]" />
-            </div>
+        <section id="pain" className="bg-[#1a0a2e] py-20">
+            <div className="container-custom">
+                <div className="tag-custom !bg-white/10 !text-[#d4aaff] mb-4.5">Do you feel this way?</div>
+                <h2 className="h2-custom text-white mb-3.5">You Are Not Broken.<br />You Are Just Not Heard.</h2>
+                <p className="lead-custom text-[#c9b8e0] mb-10">So many women suffer for years — not because there is no solution, but because no one has ever looked at the whole picture.</p>
 
-            <div className="container mx-auto px-4 relative z-10">
-                <motion.div 
-                    initial="hidden" 
-                    whileInView="show" 
-                    viewport={{ once: true }}
-                    className="text-center max-w-3xl mx-auto mb-8"
-                >
-                    <motion.span variants={fadeUp} className="text-primary-600 font-bold tracking-[0.2em] uppercase text-sm mb-4 block">
-                        YOU ARE NOT ALONE
-                    </motion.span>
-                    <motion.h2 variants={fadeUp} className="text-4xl md:text-5xl font-bold text-slate-900 mb-6 font-serif">
-                        Does Any of this Sound Like You?
-                    </motion.h2>
-                </motion.div>
-
-                <motion.div 
-                    variants={stagger}
-                    initial="hidden"
-                    whileInView="show"
-                    viewport={{ once: true }}
-                    className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"
-                >
-                    {problems.map((item, index) => (
-                        <motion.div
-                            key={index}
-                            variants={fadeUp}
-                            whileHover={{ y: -5, transition: { duration: 0.2 } }}
-                            className="bg-white/70 backdrop-blur-sm border border-white p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl hover:shadow-primary-100/20 transition-all duration-300"
-                        >
-                            <div className="w-14 h-14 bg-primary-50 rounded-2xl flex items-center justify-center text-primary-500 mb-6 group-hover:bg-primary-500 group-hover:text-white transition-colors">
-                                {item.icon}
-                            </div>
-                            <p className="text-lg text-slate-700 leading-relaxed font-medium">
-                                {item.text}
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    {problems.map((problem, index) => (
+                        <div key={index} className="bg-white/5 border border-white/10 rounded-2xl p-6 flex gap-4 items-start">
+                            <span className="text-2xl shrink-0">{problem.icon}</span>
+                            <p className="text-[15px] text-[#ddd] leading-relaxed">
+                                {problem.text}
                             </p>
-                        </motion.div>
+                        </div>
                     ))}
-                </motion.div>
+                </div>
 
-                <motion.div 
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    whileInView={{ opacity: 1, scale: 1 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: 0.5, duration: 0.8 }}
-                    className="mt-10 text-center"
-                >
-                    <div className="inline-flex items-center gap-3 px-8 py-4 bg-white rounded-full shadow-lg border border-primary-100">
-                        <Heart className="text-rose-500 fill-rose-500 animate-pulse" size={24} />
-                        <p className="text-xl md:text-2xl font-bold text-slate-900">
-                            If you nodded yes — you are in exactly the right place.
-                        </p>
-                    </div>
-                </motion.div>
+                <div className="text-center mt-12">
+                    <p className="text-[#c9b8e0] text-[15px] mb-4">If any of this resonates — you are in the right place.</p>
+                    <Link to="/appointment" className="btn-primary-custom">
+                        Apply for Your Free Discovery Call →
+                    </Link>
+                </div>
             </div>
         </section>
     );
